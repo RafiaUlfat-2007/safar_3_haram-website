@@ -1,0 +1,327 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aman Pilgrims , Agency Details</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/agency.css">
+</head>
+<body>
+<!-- Navbar -->
+
+<nav class="sh-navbar" data-no-i18n>
+  <div class="nav-shell">
+    <a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="hajj-guide.html">Hajj Guide</a></li>
+      <li><a href="umrah-guide.html">Umrah Guide</a></li>
+
+    <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+      <li><a href="agent.html">Agent</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="agent-contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+   
+      <a href="login.html" class="auth-link" data-auth="guest">Login</a>
+      <a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+      <a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+        <i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+      </a>
+      <a href="#" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+    </div>
+  </div>
+</nav>
+<main class="container my-4">
+  <section class="agency-header glass p-3 mb-4"><div class="row g-3 align-items-center"><div class="col-md-4"><img src="images/hotel5.jfif" alt="Aman Pilgrims" class="img-fluid rounded-banner"></div><div class="col-md-8"><h1>Aman Pilgrims</h1><h5 class="text-muted">Agent: Dr. Mustafa Ali</h5><div class="d-flex align-items-center gap-3 mb-2"><div class="rating-large">4.6 <i class="fa-solid fa-star text-gold"></i></div><div><i class="fa-solid fa-location-dot"></i> Jeddah</div></div><p class="lead">Trusted family and senior support, medically-equipped groups and accessible rooms.</p></div></div></section>
+
+
+    <!-- Hajj & Umrah Packages Section -->
+  <section class="section sacred-gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Popular Packages</span>
+        <h2>Hajj Available Packages </h2>
+        <p class="muted">Choose from our curated packages designed for comfort, affordability, and spiritual fulfillment.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Premium Package -->
+        <article class="package-card glass">
+          <h4 class="text-gold">Premium Package</h4>
+          <p class="muted">Duration: <strong>12 days</strong></p>
+          
+          <div class="form-group mb-3">
+            <label class="form-label text-gold">Hotel Category</label>
+            <select class="form-select hotel-select" data-package="premium">
+              <option value="">Choose hotel</option>
+              <option value="hotel1.html">Makkah Clock Royal Tower</option>
+              <option value="hotel2.html">Swissotel Makkah</option>
+              <option value="hotel3.html">Pullman ZamZam Makkah</option>
+              <option value="hotel4.html">Hilton Suites Makkah</option>
+            </select>
+          </div>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i>Transport: Private AC coach</li>
+            <li><i class="fa-solid fa-check"></i>Visa assistance included</li>
+            <li><i class="fa-solid fa-check"></i>Meals included</li>
+            <li><i class="fa-solid fa-check"></i>Guided support</li>
+          </ul>
+
+          <div class="pkg-footer">
+            <div class="pkg-price">SAR 19,999</div>
+            <a href="agent-contact.html" class="btn btn-gold btn-sm">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Standard Package -->
+        <article class="package-card glass">
+          <h4 class="text-gold">Standard Package</h4>
+          <p class="muted">Duration: <strong>9 days</strong></p>
+          
+          <div class="form-group mb-3">
+            <label class="form-label text-gold">Hotel Category</label>
+            <select class="form-select hotel-select" data-package="standard">
+              <option value="">Choose hotel</option>
+              <option value="hotel2.html">Swissotel Makkah</option>
+              <option value="hotel3.html">Pullman ZamZam Makkah</option>
+              <option value="hotel4.html">Hilton Suites Makkah</option>
+              <option value="hotel1.html">Makkah Clock Royal Tower</option>
+            </select>
+          </div>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i>Transport: Shared AC coach</li>
+            <li><i class="fa-solid fa-check"></i>Visa assistance included</li>
+            <li><i class="fa-solid fa-check"></i>Comfortable hotels</li>
+          </ul>
+
+          <div class="pkg-footer">
+            <div class="pkg-price">SAR 12,999</div>
+            <a href="agent-contact.html" class="btn btn-gold btn-sm">Book Now</a>
+          </div>
+        </article>
+
+        <!-- VIP Package -->
+        <article class="package-card glass">
+          <h4 class="text-gold">VIP Package</h4>
+          <p class="muted">Duration: <strong>15 days</strong></p>
+          
+          <div class="form-group mb-3">
+            <label class="form-label text-gold">Hotel Category</label>
+            <select class="form-select hotel-select" data-package="vip">
+              <option value="">Choose hotel</option>
+              <option value="hotel4.html">Hilton Suites Makkah</option>
+              <option value="hotel1.html">Makkah Clock Royal Tower</option>
+              <option value="hotel2.html">Swissotel Makkah</option>
+            </select>
+          </div>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i>Transport: Luxury private coach</li>
+            <li><i class="fa-solid fa-check"></i>Visa fast-track</li>
+            <li><i class="fa-solid fa-check"></i>Premium meals</li>
+            <li><i class="fa-solid fa-check"></i>Personal guide & assistant</li>
+          </ul>
+
+          <div class="pkg-footer">
+            <div class="pkg-price">SAR 29,999</div>
+            <a href="agent-contact.html" class="btn btn-gold btn-sm">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Packages -->
+ <section class="section sacred-gallery">
+      <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Popular Packages</span>
+        <h2>Umrah Available Packages </h2>
+        <p class="muted">Choose from our curated packages designed for comfort, affordability, and spiritual fulfillment.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Premium Package -->
+        <article class="package-card glass">
+          <h4 class="text-gold">Premium Package</h4>
+          <p class="muted">Duration: <strong>12 days</strong></p>
+          
+          <div class="form-group mb-3">
+            <label class="form-label text-gold">Hotel Category</label>
+            <select class="form-select hotel-select" data-package="premium">
+              <option value="">Choose hotel</option>
+              <option value="hotel1.html">Makkah Clock Royal Tower</option>
+              <option value="hotel2.html">Swissotel Makkah</option>
+              <option value="hotel3.html">Pullman ZamZam Makkah</option>
+              <option value="hotel4.html">Hilton Suites Makkah</option>
+            </select>
+          </div>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i>Transport: Private AC coach</li>
+            <li><i class="fa-solid fa-check"></i>Visa assistance included</li>
+            <li><i class="fa-solid fa-check"></i>Meals included</li>
+            <li><i class="fa-solid fa-check"></i>Guided support</li>
+          </ul>
+
+          <div class="pkg-footer">
+            <div class="pkg-price">SAR 19,999</div>
+            <a href="agent-contact.html" class="btn btn-gold btn-sm">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Standard Package -->
+        <article class="package-card glass">
+          <h4 class="text-gold">Standard Package</h4>
+          <p class="muted">Duration: <strong>9 days</strong></p>
+          
+          <div class="form-group mb-3">
+            <label class="form-label text-gold">Hotel Category</label>
+            <select class="form-select hotel-select" data-package="standard">
+              <option value="">Choose hotel</option>
+              <option value="hotel2.html">Swissotel Makkah</option>
+              <option value="hotel3.html">Pullman ZamZam Makkah</option>
+              <option value="hotel4.html">Hilton Suites Makkah</option>
+              <option value="hotel1.html">Makkah Clock Royal Tower</option>
+            </select>
+          </div>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i>Transport: Shared AC coach</li>
+            <li><i class="fa-solid fa-check"></i>Visa assistance included</li>
+            <li><i class="fa-solid fa-check"></i>Comfortable hotels</li>
+          </ul>
+
+          <div class="pkg-footer">
+            <div class="pkg-price">SAR 12,999</div>
+            <a href="agent-contact.html" class="btn btn-gold btn-sm">Book Now</a>
+          </div>
+        </article>
+
+        <!-- VIP Package -->
+        <article class="package-card glass">
+          <h4 class="text-gold">VIP Package</h4>
+          <p class="muted">Duration: <strong>15 days</strong></p>
+          
+          <div class="form-group mb-3">
+            <label class="form-label text-gold">Hotel Category</label>
+            <select class="form-select hotel-select" data-package="vip">
+              <option value="">Choose hotel</option>
+              <option value="hotel4.html">Hilton Suites Makkah</option>
+              <option value="hotel1.html">Makkah Clock Royal Tower</option>
+              <option value="hotel2.html">Swissotel Makkah</option>
+            </select>
+          </div>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i>Transport: Luxury private coach</li>
+            <li><i class="fa-solid fa-check"></i>Visa fast-track</li>
+            <li><i class="fa-solid fa-check"></i>Premium meals</li>
+            <li><i class="fa-solid fa-check"></i>Personal guide & assistant</li>
+          </ul>
+
+          <div class="pkg-footer">
+            <div class="pkg-price">SAR 29,999</div>
+            <a href="agent-contact.html" class="btn btn-gold btn-sm">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Packages -->
+  <!-- Footer -->
+    <footer class="sh-footer" data-no-i18n>
+      <div class="container">
+        <div class="foot-grid">
+          <div>
+            <div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+            <p class="muted" style="font-size:.9rem">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah Ã¢â‚¬â€ verified packages, AI guidance and pilgrim tools in one place.</p>
+          </div>
+          <div>
+            <h5>Journey</h5>
+            <ul>
+              <li><a href="hajj-guide.html">Hajj Guide</a></li>
+              <li><a href="umrah-guide.html">Umrah Guide</a></li>
+                    <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Packages</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">Hajj Packages</a></li>
+          <li><a class="dropdown-item" href="packages.html">Umrah Packages</a></li>
+          <li><a class="dropdown-item" href="packages.html">Economy Package</a></li>
+          <li><a class="dropdown-item" href="packages.html">Deluxe Package</a></li>
+          <li><a class="dropdown-item" href="packages.html">VIP Package</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+              <li><a href="tools.html">Pilgrim Tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>Support</h5>
+            <ul>
+              <li><a href="agent-contact.html">Contact</a></li>
+              <li><a href="index.html#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>Connect</h5>
+            <ul>
+              <li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i>hello@safareharam.com</a></li>
+              <li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i>+966 5000 00000</a></li>
+              <li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i>WhatsApp Support</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bot">Ã‚Â© 2026 Safar-e-Haram. Crafted with reverence.</div>
+      </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/agency.js"></script>
+</body>
+</html>
+
+
+
+
+

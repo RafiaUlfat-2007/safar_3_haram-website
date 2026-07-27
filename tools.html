@@ -1,0 +1,379 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pilgrim Tools Safar-e-Haram</title>
+<meta name="description" content="Qibla compass, prayer times, currency converter, Tawaf counter, Hijri date.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+
+<nav class="sh-navbar" data-no-i18n>
+  <div class="nav-shell">
+    <a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-menu" id="navMenu">
+      
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hajj-guide.html">Hajj Guide</a></li>
+      <li><a href="umrah-guide.html">Umrah Guide</a></li>
+       <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+      <li><a href="agent.html" >Agent</a></li>
+
+      <li><a href="tools.html" class="active">Tools</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+     <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      
+      <a href="login.html" class="auth-link" data-auth="guest">Login</a>
+      <a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+      <a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+        <i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+      </a>
+      <a href="#" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section class="tools-hero">
+  <div class="container">
+    <span class="eyebrow"><i class="fa-solid fa-toolbox"></i></span>
+    <h1 data-i18n="tools.title">Pilgrim Tools</h1>
+    <p data-i18n="tools.sub">Essential, working utilities for your sacred journey.</p>
+  </div>
+</section>
+
+<section class="section tools-panel" style="padding-top:20px">
+  <div class="container">
+    <div class="tools-grid">
+      <div class="tool-card scroll-reveal fade-up">
+        <div class="ic"><i class="fa-solid fa-compass"></i></div>
+        <h4 data-i18n="tools.qibla">Qibla Compass</h4>
+        <p class="desc" data-i18n="tools.qibla_d">Find the direction of the Holy Kaaba from your location.</p>
+        <div class="qibla-compass">
+          <span class="cmark n">N</span><span class="cmark s">S</span><span class="cmark e">E</span><span class="cmark w">W</span>
+          <div class="qibla-needle"></div><div class="qibla-center"></div>
+        </div>
+        <div id="qiblaOut" class="tool-out">â€”</div>
+        <div class="row2" style="margin-top:8px">
+          <button id="qLocateBtn" type="button" class="tool-btn btn btn-gold" data-i18n="tools.locate">Locate Me</button>
+          <button id="qCalibrateBtn" type="button" class="tool-btn btn btn-outline ghost" data-i18n="tools.calibrate">Calibrate</button>
+        </div>
+      </div>
+      <div class="tool-card scroll-reveal fade-up stagger-1">
+        <div class="ic"><i class="fa-solid fa-clock"></i></div>
+        <h4 data-i18n="tools.prayer">Prayer Times â€” Makkah</h4>
+        <p class="desc" data-i18n="tools.prayer_d">Live daily Salah timings for Makkah al-Mukarramah.</p>
+        <ul id="prayerList" class="prayer-list"></ul>
+        <button id="prayerRefreshBtn" type="button" class="tool-btn btn btn-outline ghost" style="margin-top:10px" data-i18n="tools.refresh">Refresh</button>
+      </div>
+      <div class="tool-card scroll-reveal fade-up stagger-2">
+        <div class="ic"><i class="fa-solid fa-money-bill-transfer"></i></div>
+        <h4 data-i18n="tools.currency">Currency Converter</h4>
+        <p class="desc" data-i18n="tools.currency_d">Convert SAR â†” PKR / USD / INR / AED instantly.</p>
+        <input type="number" id="curAmt" data-i18n="tools.amount_placeholder" data-i18n-attr="placeholder" placeholder="Amount" value="100">
+        <div class="row2">
+          <select id="curFrom">
+            <option value="SAR">SAR</option><option value="PKR">PKR</option>
+            <option value="USD">USD</option><option value="INR">INR</option>
+            <option value="AED">AED</option><option value="GBP">GBP</option>
+          </select>
+          <select id="curTo">
+            <option value="PKR">PKR</option><option value="SAR">SAR</option>
+            <option value="USD">USD</option><option value="INR">INR</option>
+            <option value="AED">AED</option><option value="GBP">GBP</option>
+          </select>
+        </div>
+        <button id="convertBtn" type="button" class="tool-btn btn btn-gold" style="margin-top:8px" data-i18n="tools.convert">Convert</button>
+        <div id="curOut" class="tool-out">â€”</div>
+      </div>
+      <div class="tool-card scroll-reveal fade-up stagger-3">
+        <div class="ic"><i class="fa-solid fa-kaaba"></i></div>
+        <h4 data-i18n="tools.tawaf">Tawaf Counter</h4>
+        <p class="desc" data-i18n="tools.tawaf_d">Track your 7 rounds around the Kaaba with vibration feedback.</p>
+        <div class="tawaf-num" id="tawafNum">0<small>of 7</small></div>
+        <div class="tawaf-dots">
+          <div class="tdot"></div><div class="tdot"></div><div class="tdot"></div>
+          <div class="tdot"></div><div class="tdot"></div><div class="tdot"></div><div class="tdot"></div>
+        </div>
+        <div class="row2">
+          <button id="tawafIncBtn" type="button" class="tool-btn btn btn-gold" data-i18n="tools.inc">+1 Round</button>
+          <button id="tawafResetBtn" type="button" class="tool-btn btn btn-outline ghost" data-i18n="tools.reset">Reset</button>
+        </div>
+        <div id="tawafOut" class="tool-out"></div>
+      </div>
+      <div class="tool-card scroll-reveal fade-up stagger-4">
+        <div class="ic"><i class="fa-solid fa-calendar-days"></i></div>
+        <h4 data-i18n="tools.hijri">Hijri Date</h4>
+        <p class="desc" data-i18n="tools.hijri_d">Today's Hijri date with the Gregorian equivalent.</p>
+        <div id="hijriOut"></div>
+        <button id="hijriRefreshBtn" type="button" class="tool-btn btn btn-outline ghost" style="margin-top:10px" data-i18n="tools.refresh">Refresh</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 1 â€“ DUAS LIBRARY -->
+<section class="section tools-panel premium-section">
+  <div class="container">
+    <div class="section-head scroll-reveal fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-book-quran"></i> Duas Library</span>
+      <h2>Premium supplications for every sacred step</h2>
+      <p class="muted">Search by situation, filter by ritual, and keep your most trusted duas close at hand.</p>
+    </div>
+    <div class="premium-toolbar scroll-reveal fade-up">
+      <input type="search" id="duaSearch" class="premium-input" placeholder="Search for a dua...">
+      <div class="premium-filters" id="duaFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+        <button class="filter-btn" data-filter="ihram">Ihram</button>
+        <button class="filter-btn" data-filter="tawaf">Tawaf</button>
+        <button class="filter-btn" data-filter="sai">Sai</button>
+        <button class="filter-btn" data-filter="mina">Mina</button>
+        <button class="filter-btn" data-filter="arafat">Arafat</button>
+        <button class="filter-btn" data-filter="muzdalifah">Muzdalifah</button>
+        <button class="filter-btn" data-filter="ramy">Ramy</button>
+        <button class="filter-btn" data-filter="wada">Tawaf al-Wada</button>
+      </div>
+    </div>
+    <div id="duasGrid" class="premium-grid duas-grid"></div>
+  </div>
+</section>
+
+
+
+<!-- SECTION 3 â€“ VIDEO GUIDE -->
+<section class="section tools-panel premium-section">
+  <div class="container">
+    <div class="section-head scroll-reveal fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-video"></i> Video Learning Center</span>
+      <h2>Guided lessons for Hajj, Umrah and beyond</h2>
+      <p class="muted">Watch short, practical tutorials with clear visual previews and learn each ritual with confidence.</p>
+    </div>
+    <div class="premium-toolbar scroll-reveal fade-up">
+      <div class="premium-filters" id="videoFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Hajj">Hajj</button>
+        <button class="filter-btn" data-filter="Umrah">Umrah</button>
+        <button class="filter-btn" data-filter="Women">Women</button>
+        <button class="filter-btn" data-filter="Senior">Senior</button>
+        <button class="filter-btn" data-filter="Duas">Duas</button>
+      </div>
+    </div>
+    <div id="videosGrid" class="premium-grid video-grid"></div>
+  </div>
+</section>
+
+<!-- SECTION 4 â€“ PILGRIM CHECKLIST -->
+<section class="section tools-panel premium-section">
+  <div class="container">
+    <div class="section-head scroll-reveal fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-square-check"></i> Pilgrim Checklist</span>
+      <h2>Track your essentials before departure</h2>
+      <p class="muted">Check off each item, save your progress locally, and print your final list.</p>
+    </div>
+    <div class="checklist-shell scroll-reveal fade-up">
+      <div class="checklist-card">
+        <div class="checklist-top">
+          <div>
+            <h4>Ready for the journey</h4>
+            <p class="muted">Keep your essentials organised in one place.</p>
+          </div>
+          <div class="progress-pill" id="checklistProgressText">0%</div>
+        </div>
+        <div class="progress-bar"><div id="checklistProgressBar" class="progress-fill"></div></div>
+        <ul id="checklistItems" class="checklist-list"></ul>
+        <div class="checklist-actions">
+          <button id="printChecklistBtn" class="tool-btn btn btn-gold"><i class="fa-solid fa-print"></i> Print</button>
+          <button id="downloadChecklistBtn" class="tool-btn btn btn-outline ghost"><i class="fa-solid fa-download"></i> Download</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5 â€“ PACKING CHECKLIST -->
+<section class="section tools-panel premium-section">
+  <div class="container">
+    <div class="section-head scroll-reveal fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-suitcase-rolling"></i> Packing Checklist</span>
+      <h2>Beautifully organised packing essentials</h2>
+      <p class="muted">A compact guide to keep your packing plan simple and stress-free.</p>
+    </div>
+    <div class="premium-grid icon-grid">
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-shirt"></i></div><h4>Clothes</h4><p>Lightweight, modest outfits for travel and worship.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-person-dress"></i></div><h4>Ihram</h4><p>Two white garments and the right preparation for Ihram.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-vest"></i></div><h4>Abaya</h4><p>Comfortable and modest layers for daily use.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-shoe-prints"></i></div><h4>Slippers</h4><p>Easy footwear for walking and movement.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-umbrella"></i></div><h4>Umbrella</h4><p>Useful for sun, heat and sudden rain.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-bottle-water"></i></div><h4>Water Bottle</h4><p>Stay hydrated while travelling and during long days.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-syringe"></i></div><h4>Medicines</h4><p>Keep essential prescriptions, pain relief and vitamins.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-battery-three-quarters"></i></div><h4>Power Bank</h4><p>Carry enough power for phones, maps and prayer tools.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-sim-card"></i></div><h4>SIM Card</h4><p>A local connection for navigation and communication.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-plug"></i></div><h4>Charger</h4><p>Charge multiple devices without hassle.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-bag-shopping"></i></div><h4>Dates Bag</h4><p>Carry snacks for energy between rituals and travel.</p>
+      </article>
+      <article class="premium-card icon-card">
+        <div class="card-icon"><i class="fa-solid fa-toilets-portable"></i></div><h4>Toiletries</h4><p>Small essentials for comfort and personal care.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6 â€“ EMERGENCY CONTACTS -->
+<section class="section tools-panel premium-section">
+  <div class="container">
+    <div class="section-head scroll-reveal fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-phone-volume"></i> Emergency Contacts</span>
+      <h2>Professional support at your fingertips</h2>
+      <p class="muted">Use these trusted numbers whenever you need immediate help.</p>
+    </div>
+    <div class="premium-grid emergency-grid">
+      <article class="premium-card emergency-card">
+        <div class="card-icon"><i class="fa-solid fa-hospital"></i></div><h4>Saudi Emergency Number</h4><p>911</p><a href="tel:911" class="tool-btn gold-btn small">Call Now</a>
+      </article>
+      <article class="premium-card emergency-card">
+        <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div><h4>Police</h4><p>999</p><a href="tel:999" class="tool-btn gold-btn small">Call Now</a>
+      </article>
+      <article class="premium-card emergency-card">
+        <div class="card-icon"><i class="fa-solid fa-ambulance"></i></div><h4>Ambulance</h4><p>997</p><a href="tel:997" class="tool-btn gold-btn small">Call Now</a>
+      </article>
+      <article class="premium-card emergency-card">
+        <div class="card-icon"><i class="fa-solid fa-fire-extinguisher"></i></div><h4>Fire Department</h4><p>998</p><a href="tel:998" class="tool-btn gold-btn small">Call Now</a>
+      </article>
+      <article class="premium-card emergency-card">
+        <div class="card-icon"><i class="fa-solid fa-house-medical"></i></div><h4>Hospital</h4><p>+966 2 511 1111</p><a href="tel:+96625111111" class="tool-btn gold-btn small">Call Now</a>
+      </article>
+      <article class="premium-card emergency-card">
+        <div class="card-icon"><i class="fa-solid fa-building-columns"></i></div><h4>Pakistan Embassy</h4><p>+966 12 670 0600</p><a href="tel:+966126700600" class="tool-btn gold-btn small">Call Now</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7 â€“ MAKKAH TRANSPORT GUIDE -->
+<section class="section tools-panel premium-section">
+  <div class="container">
+    <div class="section-head scroll-reveal fade-up">
+      <span class="eyebrow"><i class="fa-solid fa-bus"></i> Makkah Transport Guide</span>
+      <h2>Easy travel options around the holy city</h2>
+      <p class="muted">Choose the most practical transport option for your route and budget.</p>
+    </div>
+    <div class="premium-grid transport-grid">
+      <article class="premium-card transport-card">
+        <img src="images/t7.jfif" alt="Haramain train" loading="lazy">
+        <div class="transport-copy"><h4>Haramain High Speed Railway</h4><p>Fast and comfortable for travel between Makkah and Madinah.</p><div class="meta-row"><span>Fare: SAR 100+</span><span>Time: 2 hrs</span></div><a href="haramain-train.html" class="tool-btn gold-btn small">Learn More</a></div>
+      </article>
+      <article class="premium-card transport-card">
+        <img src="images/t1.jfif" alt="Taxi" loading="lazy">
+        <div class="transport-copy"><h4>Taxi</h4><p>Best for direct routes and flexible departures from hotels or airports.</p><div class="meta-row"><span>Fare: SAR 20–60</span><span>Time: 15–40 min</span></div><a href="taxi-service.html" class="tool-btn gold-btn small">Learn More</a></div>
+      </article>
+      <article class="premium-card transport-card">
+        <img src="images/t6.jfif" alt="SAPTCO bus" loading="lazy">
+        <div class="transport-copy"><h4>SAPTCO Bus</h4><p>Reliable and affordable for broader city travel and intercity routes.</p><div class="meta-row"><span>Fare: SAR 10–25</span><span>Time: 20–60 min</span></div><a href="makkah-metro.html" class="tool-btn gold-btn small">Learn More</a></div>
+      </article>
+      <article class="premium-card transport-card">
+        <img src="images/t5.jfif" alt="Hotel shuttle" loading="lazy">
+        <div class="transport-copy"><h4>Hotel Shuttle</h4><p>Convenient for pilgrims staying near the Haram or major hotels.</p><div class="meta-row"><span>Fare: Often included</span><span>Time: 10–20 min</span></div><a href="haram-shuttle.html" class="tool-btn gold-btn small">Learn More</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+
+<footer class="sh-footer" data-no-i18n>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+        <p class="muted" style="font-size:.9rem">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah â€” verified packages, AI guidance and pilgrim tools in one place.</p>
+      </div>
+      <div>
+        <h5>Journey</h5>
+        <ul>
+          <li><a href="hajj.html">Hajj Packages</a></li>
+          <li><a href="umrah.html">Umrah Packages</a></li>
+          <li><a href="tools.html">Pilgrim Tools</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="women.html">Women Guide</a></li>
+          <li><a href="seniors.html">Senior Support</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i>hello@safareharam.com</a></li>
+          <li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i>+966 5000 00000</a></li>
+          <li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i>WhatsApp Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">Â© 2026 Safar-e-Haram. Crafted with reverence. All packages are operated by licensed Saudi Ministry-approved agencies.</div>
+  </div>
+</footer>
+<script src="js/i18n.js"></script>
+<script src="js/scroll-reveal.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/assistant.js"></script>
+<script src="js/tools.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>`n</body></html>
+
+

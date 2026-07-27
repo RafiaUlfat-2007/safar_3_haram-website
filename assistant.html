@@ -1,0 +1,231 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>AI Assistant Hajj & Umrah Guide</title>
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+	<!-- Font Awesome -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">`n<link rel="stylesheet" href="css/style.css">
+	<style>
+		/* Small page-specific overrides kept here */
+		.assistant-shell{display:flex;gap:24px;align-items:flex-start;padding:60px 24px}
+		.assistant-sidebar{width:220px;flex:0 0 220px}
+		.assistant-content{flex:1}
+		.side-btn{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:12px;margin-bottom:8px;border:1px solid rgba(255,255,255,.04);background:transparent;color:var(--ivory);cursor:pointer}
+		.side-btn.active{background:var(--gold);color:#0a0a0a}
+		.qa-search{display:flex;gap:8px;margin-bottom:16px}
+		.qa-search input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.02);color:var(--ivory)}
+		.qa-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+		.qa-card{padding:14px;border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.02),rgba(255,255,255,.01));border:1px solid rgba(212,175,55,.06);cursor:pointer}
+		.qa-card:hover{transform:translateY(-4px)}
+		.qa-answer{display:none;padding:12px;margin-top:8px;border-left:3px solid var(--gold);background:rgba(212,175,55,.04);border-radius:6px}
+		.qa-card.active + .qa-answer{display:block}
+		@media(max-width:900px){.assistant-shell{flex-direction:column}.assistant-sidebar{width:100%}.qa-list{grid-template-columns:1fr}}
+	</style>
+</head>
+<body>
+
+<!-- =========================
+Navbar (home-style)
+========================= -->
+
+<nav class="sh-navbar" data-no-i18n>
+	<div class="nav-shell">
+		<a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+		<ul class="nav-menu" id="navMenu">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="hajj-guide.html">Hajj Guide</a></li>
+			<li><a href="umrah-guide.html">Umrah Guide</a></li>
+	 <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+			<li><a href="agent.html">Agent</a></li>
+			<li><a href="tools.html">Tools</a></li>
+			<li><a href="index.html#faq">FAQ</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul>
+		<div class="nav-actions">
+			<a href="login.html" class="auth-link" data-auth="guest">Login</a>
+			<a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+			<a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+				<i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+			</a>
+			<a href="#" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+		</div>
+	</div>
+</nav>
+
+<main class="container">
+	<div class="glass assistant-shell">
+
+		<aside class="assistant-sidebar">
+			<h3 class="eyebrow">Assistant</h3>
+			<button class="side-btn active" data-target="all">All</button>
+			<button class="side-btn" data-target="hajj">Hajj</button>
+			<button class="side-btn" data-target="umrah">Umrah</button>
+			<button class="side-btn" data-target="travel">Travel & Visas</button>
+			<div style="margin-top:18px">
+				<a class="card-btn" href="contact.html">Contact Support</a>
+			</div>
+		</aside>
+
+		<section class="assistant-content">
+			<h1 class="gold-text">Hajj & Umrah Q&amp;A</h1>
+
+			<div class="qa-search" style="margin-top:12px">
+				<input id="qa-search" placeholder="Search questions (e.g. Ihram, Tawaf)...">
+				<button id="qa-clear" class="btn-outline">Clear</button>
+			</div>
+
+			<div id="qa-areas">
+
+				<div id="all" class="qa-area">
+					<div class="qa-section-title">All Questions</div>
+					<div class="qa-list">
+						<!-- Hajj -->
+						<div>
+							<div class="qa-card qa-question" data-answer="a1">What is the minimum age for Hajj?</div>
+							<div id="a1" class="qa-answer">There is no fixed minimum age; the pilgrim must be physically and mentally able. Guardians should accompany minors; check local rules.</div>
+						</div>
+						<div>
+							<div class="qa-card qa-question" data-answer="a2">What are the main rituals of Hajj?</div>
+							<div id="a2" class="qa-answer">Main rituals: Ihram, Tawaf, Sa'i, Wuquf at Arafat, Muzdalifah, Rami, Qurbani, Tawaf al-Wada.</div>
+						</div>
+						<!-- Umrah -->
+						<div>
+							<div class="qa-card qa-question" data-answer="b1">When is the best time to perform Umrah?</div>
+							<div id="b1" class="qa-answer">Umrah is allowed year-round; Ramadan is spiritually rewarding but busier.</div>
+						</div>
+						<div>
+							<div class="qa-card qa-question" data-answer="b2">What is the difference between Hajj and Umrah?</div>
+							<div id="b2" class="qa-answer">Hajj is obligatory on eligible Muslims at specific dates; Umrah is shorter and optional, done anytime.</div>
+						</div>
+						<!-- Travel -->
+						<div>
+							<div class="qa-card qa-question" data-answer="b4">Do I need a visa for Umrah?</div>
+							<div id="b4" class="qa-answer">Most nationalities need a visa; check the Saudi consulate or use an approved travel agent.</div>
+						</div>
+						<div>
+							<div class="qa-card qa-question" data-answer="a3">How long does Hajj take?</div>
+							<div id="a3" class="qa-answer">Hajj rituals span specific days in Dhu al-Hijjah; typical trips last 5â€“10 days depending on logistics.</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="hajj" class="qa-area" style="display:none">
+					<div class="qa-section-title">Hajj â€” Common Questions</div>
+					<div class="qa-list">
+						<div>
+							<div class="qa-card qa-question" data-answer="a1b">What is Ihram and how to enter it?</div>
+							<div id="a1b" class="qa-answer">Ihram is the sacred state entered by intention and specific clothing rules; before entering the Miqat make niyyah and wear the prescribed garments.</div>
+						</div>
+						<div>
+							<div class="qa-card qa-question" data-answer="a2b">What is Wuquf at Arafat?</div>
+							<div id="a2b" class="qa-answer">Standing at Arafat on the 9th of Dhu al-Hijjah from midday until sunset is a central obligation of Hajj.</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="umrah" class="qa-area" style="display:none">
+					<div class="qa-section-title">Umrah â€” Common Questions</div>
+					<div class="qa-list">
+						<div>
+							<div class="qa-card qa-question" data-answer="b1b">How to perform Tawaf?</div>
+							<div id="b1b" class="qa-answer">Perform seven anti-clockwise circuits around the Kaaba, starting and ending at the Black Stone, with dua between circuits if desired.</div>
+						</div>
+						<div>
+							<div class="qa-card qa-question" data-answer="b2b">What is Sa'i?</div>
+							<div id="b2b" class="qa-answer">Sa'i is walking seven times between Safa and Marwah following the Prophet's practice.</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="travel" class="qa-area" style="display:none">
+					<div class="qa-section-title">Travel & Visas</div>
+					<div class="qa-list">
+						<div>
+							<div class="qa-card qa-question" data-answer="t1">Which vaccinations are required?</div>
+							<div id="t1" class="qa-answer">Saudi authorities often require meningitis and recommend flu and routine vaccines; check current health advisories before travel.</div>
+						</div>
+						<div>
+							<div class="qa-card qa-question" data-answer="t2">Can I combine Umrah with tourism?</div>
+							<div id="t2" class="qa-answer">Yes; many pilgrims add extra days for visiting Madinah and other sites, subject to visa conditions and travel plans.</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+		</section>
+
+	</div>
+</main>
+
+<script src="js/javascript.js"></script>
+
+<!-- Footer -->
+<footer class="sh-footer" data-no-i18n>
+	<div class="container">
+		<div class="foot-grid">
+			<div>
+				<div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+				<p class="muted" style="font-size:.9rem">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah â€” verified packages, AI guidance and pilgrim tools in one place.</p>
+			</div>
+			<div>
+				<h5>Journey</h5>
+				<ul>
+					<li><a href="hajj.html">Hajj Packages</a></li>
+					<li><a href="umrah.html">Umrah Packages</a></li>
+					<li><a href="tools.html">Pilgrim Tools</a></li>
+					<li><a href="dashboard.html">Dashboard</a></li>
+				</ul>
+			</div>
+			<div>
+				<h5>Support</h5>
+				<ul>
+					<li><a href="women.html">Women Guide</a></li>
+					<li><a href="seniors.html">Senior Support</a></li>
+					<li><a href="index.html#faq">FAQ</a></li>
+					<li><a href="index.html#contact">Contact Us</a></li>
+				</ul>
+			</div>
+			<div>
+				<h5>Connect</h5>
+				<ul>
+					<li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i>hello@safareharam.com</a></li>
+					<li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i>+966 5000 00000</a></li>
+					<li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i>WhatsApp Support</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="foot-bot">Â© 2026 Safar-e-Haram. Crafted with reverence. All packages are operated by licensed Saudi Ministry-approved agencies.</div>
+	</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>`n</body>
+</html>
+
+
+

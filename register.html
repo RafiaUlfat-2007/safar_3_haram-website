@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register Safar-e-Haram</title>
+<meta name="description" content="Register for your Hajj & Umrah journey with a premium travel agency experience.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="sh-navbar" data-no-i18n>
+  <div class="nav-shell">
+    <a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hajj-guide.html">Hajj Guide</a></li>
+      <li><a href="umrah-guide.html">Umrah Guide</a></li>
+       <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+      <li><a href="agent.html">Agent</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      
+      <a href="login.html" class="auth-link" data-auth="guest">Login</a>
+      <a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+      <a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+        <i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+      </a>
+      <a href="index.html" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+    </div>
+  </div>
+</nav>
+<main>
+<section class="page-hero auth-hero">
+  <div class="auth-hero-bg"><img src="images/hero-kaaba.jpg" alt="Holy Kaaba"></div>
+  <div class="container">
+    <span class="eyebrow"><i class="fa-solid fa-user-plus"></i> Travel Registration</span>
+    <h1 data-i18n="auth.register_title">Reserve your sacred journey</h1>
+    <p data-i18n="auth.register_sub">Secure your Hajj or Umrah planning with a premium agency registration experience.</p>
+  </div>
+</section>
+<section class="section registration-section">
+  <div class="container">
+    <div class="registration-shell">
+      <article class="glass registration-card scroll-reveal fade-up" aria-labelledby="registration-heading">
+        <div class="registration-heading">
+          <span class="eyebrow"><i class="fa-solid fa-kaaba"></i> Premium Travel Registration</span>
+          <h2 id="registration-heading">Register for Your Hajj &amp; Umrah Journey</h2>
+          <p>Begin your sacred journey with Hajj &amp; Umrah Guide Travel Agency by completing the registration form below. Please provide accurate information so our team can contact you, verify your details, and recommend the most suitable Hajj or Umrah package for your plans.</p>
+        </div>
+
+        <form id="travelRegistrationForm" class="travel-form" novalidate>
+          <div class="form-grid">
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-user"></i></div>
+              <input id="fullName" name="fullName" type="text" placeholder="" aria-label="Full Name" aria-required="true" aria-describedby="fullNameError" required>
+              <label for="fullName">Full Name <span class="required"></span></label>
+              <div class="field-error" id="fullNameError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-users"></i></div>
+              <input id="fatherName" name="fatherName" type="text" placeholder="" aria-label="Father or Husband Name" aria-required="true" aria-describedby="fatherNameError" required>
+              <label for="fatherName">Father / Husband Name <span class="required">*</span></label>
+              <div class="field-error" id="fatherNameError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-calendar-days"></i></div>
+              <input id="dob" name="dob" type="date" aria-label="Date of Birth" aria-required="true" aria-describedby="dobError" required>
+              <label for="dob">Date of Birth <span class="required"></span></label>
+              <div class="field-error" id="dobError" role="alert"></div>
+            </div>
+
+            <div class="field-shell gender-shell" role="radiogroup" aria-labelledby="genderLabel">
+              <span class="field-label-inline" id="genderLabel">Gender <span class="required"></span></span>
+              <div class="radio-row">
+                <label class="radio-option">
+                  <input type="radio" name="gender" value="Male" aria-label="Male" aria-required="true">
+                  <span>Male</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="gender" value="Female" aria-label="Female" aria-required="true">
+                  <span>Female</span>
+                </label>
+              </div>
+              <div class="field-error" id="genderError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-id-card"></i></div>
+              <input id="nic" name="nic" type="text" inputmode="numeric" maxlength="15" placeholder="" aria-label="NICOP or CNIC Number" aria-required="true" aria-describedby="nicError" required>
+              <label for="nic">NICOP / CNIC Number <span class="required"></span></label>
+              <div class="field-error" id="nicError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-people-group"></i></div>
+              <input id="persons" name="persons" type="number" min="1" max="20" placeholder="" aria-label="Number of Persons" aria-required="true" aria-describedby="personsError" required>
+              <label for="persons">Number of Persons <span class="required"></span></label>
+              <div class="field-error" id="personsError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-clock"></i></div>
+              <input id="days" name="days" type="number" min="1" max="60" placeholder="" aria-label="Number of Days" aria-required="true" aria-describedby="daysError" required>
+              <label for="days">Number of Days <span class="required"></span></label>
+              <div class="field-error" id="daysError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-phone"></i></div>
+              <input id="phone" name="phone" type="tel" placeholder="" aria-label="Phone Number" aria-required="true" aria-describedby="phoneError" required>
+              <label for="phone">Phone Number <span class="required"></span></label>
+              <div class="field-error" id="phoneError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-envelope"></i></div>
+              <input id="email" name="email" type="email" placeholder="" aria-label="Email Address" aria-required="true" aria-describedby="emailError" required>
+              <label for="email">Email Address <span class="required"></span></label>
+              <div class="field-error" id="emailError" role="alert"></div>
+            </div>
+
+            <div class="field-shell">
+              <div class="input-icon"><i class="fa-solid fa-globe"></i></div>
+              <select id="country" name="country" aria-label="Select your country" aria-required="true" aria-describedby="countryError" required>
+                <option value=""></option>
+                <option value="Saudi Arabia">Saudi Arabia</option>
+                <option value="United Arab Emirates">United Arab Emirates</option>
+                <option value="Qatar">Qatar</option>
+                <option value="Turkey">Turkey</option>
+                <option value="Malaysia">Malaysia</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="United States">United States</option>
+                <option value="Canada">Canada</option>
+                <option value="Other">Other</option>
+              </select>
+              <label for="country">Country <span class="required"></span></label>
+              <div class="field-error" id="countryError" role="alert"></div>
+            </div>
+
+            <div class="field-shell full-span">
+              <div class="input-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <textarea id="address" name="address" rows="3" placeholder="" aria-label="Complete Address" aria-required="true" aria-describedby="addressError" required></textarea>
+              <label for="address">Complete Address <span class="required"></span></label>
+              <div class="field-error" id="addressError" role="alert"></div>
+            </div>
+
+            <div class="field-shell full-span">
+              <div class="input-icon"><i class="fa-solid fa-comment-dots"></i></div>
+              <textarea id="remarks" name="remarks" rows="4" maxlength="500" placeholder="Write any additional information or special travel requirements..." aria-label="Remarks" aria-describedby="remarksCounter"></textarea>
+              <label for="remarks">Remarks</label>
+              <div class="form-meta">
+                <span class="char-count" id="remarksCounter">0 / 500</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-gold registration-submit">
+              <span class="btn-label"><i class="fa-solid fa-paper-plane"></i> Submit Registration</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="btn btn-outline registration-clear" id="clearFormBtn">Clear Form</button>
+          </div>
+          <div class="registration-success-message" id="registrationSuccessMessage" role="status" aria-live="polite"></div>
+          <div class="registration-success-actions" id="registrationSuccessActions" style="display:none;">
+            <button type="button" class="btn btn-outline" data-close-success>Close</button>
+            <button type="button" class="btn btn-gold" data-close-success>OK</button>
+          </div>
+        </form>
+      </article>
+
+      <aside class="glass registration-side scroll-reveal fade-up stagger-1" aria-label="Why register with us">
+        <div class="side-badge"><i class="fa-solid fa-shield-halved"></i> Trusted by pilgrims</div>
+        <h3>Why choose our agency for your journey?</h3>
+        <p>Our team helps you plan every step with verified packages, transparent support, and premium guidance from booking to departure.</p>
+        <ul class="benefit-list">
+          <li><i class="fa-solid fa-check"></i> Verified Hajj &amp; Umrah packages</li>
+          <li><i class="fa-solid fa-check"></i> Dedicated travel support and guidance</li>
+          <li><i class="fa-solid fa-check"></i> Flexible planning for families and groups</li>
+          <li><i class="fa-solid fa-check"></i> Secure communication and fast follow-up</li>
+        </ul>
+        <div class="side-contact">
+          <strong>Need help now?</strong>
+          <a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope"></i> hello@safareharam.com</a>
+          <a href="tel:+966500000000"><i class="fa-solid fa-phone"></i> +966 5000 00000</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="sh-footer" data-no-i18n>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+        <p class="muted" style="font-size:.9rem">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah Ã¢â‚¬â€ verified packages, AI guidance and pilgrim tools in one place.</p>
+      </div>
+      <div>
+        <h5>Journey</h5>
+        <ul>
+          <li><a href="hajj.html">Hajj Packages</a></li>
+          <li><a href="umrah.html">Umrah Packages</a></li>
+          <li><a href="tools.html">Pilgrim Tools</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="women.html">Women Guide</a></li>
+          <li><a href="seniors.html">Senior Support</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i>hello@safareharam.com</a></li>
+          <li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i>+966 5000 00000</a></li>
+          <li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i>WhatsApp Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">Ã‚Â© 2026 Safar-e-Haram. Crafted with reverence. All packages are operated by licensed Saudi Ministry-approved agencies.</div>
+  </div>
+</footer>
+<script src="js/i18n.js"></script>
+<script src="js/scroll-reveal.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/assistant.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>`n</body></html>
+
+
+

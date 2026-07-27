@@ -1,0 +1,880 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pilgrim Guide Hajj & Umrah</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pilgrim.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="homepage hajj-guide-page">
+
+  <nav class="sh-navbar" data-no-i18n>
+  <div class="nav-shell">
+    <a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="hajj-guide.html" class="active">Hajj Guide</a></li>
+      <li><a href="umrah-guide.html">Umrah Guide</a></li>
+
+       <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+      <li><a href="agent.html">Agent</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </ul>
+    <div class="nav-actions">
+    
+      <a href="login.html" class="auth-link" data-auth="guest">Login</a>
+      <a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+      <a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+        <i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+      </a>
+      <a href="#" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+    </div>
+  </div>
+</nav>
+
+  <header class="hero">
+    <div class="hero-bg"><img src="images/Madina Munawara HD image.jfif" alt="Holy Kaaba"></div>
+    <div class="container">
+      <div class="hero-inner text-center">
+        <h1><span data-i18n="hajj.hero_title">Comprehensive Pilgrim Guide for Hajj & Umrah</span></h1>
+        <p class="lead" data-i18n="hajj.hero_lead">Practical steps, packing lists, safety tips, and special guidance for women and seniors.</p>
+        <div class="hero-actions">
+          <a href="hajj-guide.html" class="btn btn-gold btn-lg"><i class="fa-solid fa-kaaba"></i> <span data-i18n="common.read_guide">Start with Hajj</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section section-dark sacred-guide" id="main">
+    <div class="container">
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6 col-12">
+        <a href="agent.html" class="glass p-4 d-block h-100 text-decoration-none">
+          <div class="card-icon mb-3"><i class="fa-solid fa-user-tie"></i></div>
+          <h3 class="text-gold mb-3">Find Trusted Agents</h3>
+          <p class="muted mb-3">Connect with licensed agents for hotel, transport, and planning support.</p>
+          <span class="btn btn-gold btn-sm">View Agents</span>
+        </a>
+      </div>
+      <div class="col-lg-6 col-12">
+        <a href="contact.html" class="glass p-4 d-block h-100 text-decoration-none">
+          <div class="card-icon mb-3"><i class="fa-solid fa-headset"></i></div>
+          <h3 class="text-gold mb-3">Contact Support</h3>
+          <p class="muted mb-3">Need help with bookings, documents, or guidance? Reach out to our team.</p>
+          <span class="btn btn-gold btn-sm">Contact Us</span>
+        </a>
+      </div>
+    </div>
+    <article class="glass scroll-reveal fade-up">
+      <section id="hajj" class="mb-5 ">
+       
+
+
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/last.jfif" class="card-img-top fit-cover" alt="Kaaba">
+          
+          <div class="card-body">
+            <h2 class="card-title text-gold my-5" data-i18n="home.pguide.hajj.title">Introduction to Hajj</h2>
+            
+            <p class="card-text my-5" data-i18n="home.pguide.hajj.desc">Each year, millions of Muslims from all across the world perform Hajj, the sacred pilgrimage and the fifth pillar of Islam. Hajj takes place in Makkah, in modern day Saudi Arabia, during the holy month of Dhu al-Hijjah.</p>
+            <div class="quran-box my-5">
+              <h2 class="text-gold">"Quranic Verse About Hajj"</h2>
+
+               <p class="text-gold">
+              وَأَذِّنْ فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ
+
+(سورة الحج 22:27)
+              </p>
+
+              <div class="line"></div>
+
+              <p class="reference ">
+                Surah Aal-e-Imran (3:97)
+              </p>
+            </div>
+
+            <p class="card-text my-5">
+              Hajj takes place each year between the <b class="text-gold">8th and 12th of Dhu al-Hijjah,</b> in
+              accordance to the Hijri calendar. The Gregorian date will vary year to year.
+              This handy and comprehensive Hajj guide will help you understand the different
+              aspects of the holy pilgrimage, from its origin, to how to perform Hajj.
+            </p>
+
+            <h3 class="text-gold  my-3 "> Prophetic Hadith About Hajj</h3>
+            <div class="quran-box my-3">
+              <h2 class="my-5">"Prophetic Hadith About Hajj"</h2>
+
+              <p class="my-5 ">
+             مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ، رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ
+
+(رواه البخاري ومسلم)
+
+              <p class="reference">
+                Hadith | Bukhari and Muslim
+              </p>
+            </div>
+
+          <h3 class="text-gold" data-i18n="hajj.time_title">
+Time of Hajj in Islamic Calendar
+</h3>
+            <p class="card-text my-3" data-i18n="hajj.time_desc">Hajj takes place between the <b class="text-success">8th and the 12th or 13th</b> of
+              Dhu al-Hijjah each year,
+              depending on the sighting of the moon.
+              Dhu al-Hijjah is the twelfth month in the Islamic calendar and holds some of the most
+              sacred periods of the entire Islamic calendar.
+              The Gregorian dates for Hajj will vary each year, as the Islamic calendar operates on
+              the lunar cycle.</p>
+
+            <h3 class="text-gold my-3">Where Does Hajj Take Place?</h3>
+            <p class="card-text my-3">Hajj is performed in Makkah, modern day Saudi Arabia. The pilgrimage consists of
+              a series of rites and rituals across ve to six days and is performed across several
+              locations within the vicinity of Makkah.</p>
+            <h3 class="text-gold my-3">These locations include:</h3>
+            <div>
+            
+              <ul>
+                <li class="text-muted"> <p>The city of Makkah</p></li>
+                <li><p>The tent settlement of Mina</p></li>
+                <li><p>Mount Arafah</p></li>
+                <li><p>Muzdalifah</p></li>
+              </ul>
+            </div>
+
+
+
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+            <div class="circle-wrapper">
+
+              
+
+              <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+              <div class="orbit-wrapper">
+
+                <h2 class="title ">The Five Pillars of Islam</h2>
+
+                <div class="orbit-circle">
+
+                  <div class="center-text">Islam</div>
+
+                  <i class="fa-solid fa-mosque icon i1"></i>
+                  <i class="fa-solid fa-hand-holding-dollar icon i2"></i>
+                  <i class="fa-solid fa-hands-praying icon i3"></i>
+                  <i class="fa-solid fa-moon icon i4"></i>
+                  <i class="fa-solid fa-hand-point-up icon i5"></i>
+
+                </div>
+
+              </div>
+            </div>
+            <h3 class="text-gold my-3" data-i18n="hajj.pillars_title">The Five Pillars of Islam</h3>
+            <div class="card-text my-3">
+              <ul>
+                <li><p>Prayer (Salah)</p></li>
+                <li><p>Alms (Zakat)</p></li>
+                <li><p>Fasting (Sawm)</p></li>
+                <li><p>Profession of Faith (Shahada).
+                  The belief and declaration that
+                  "There is no God but God, and
+                  Muhammad is the Messenger of God"</p></li>
+                <li><p>Pilgrimage (Hajj)</p></li>
+              </ul>
+            </div>
+
+
+
+
+            <h3 class="text-gold my-3" data-i18n="hajj.prep_title">Preparation before Hajj</h3>
+            <div class="card-text my-3">
+              <ul>
+                <li><p>Get vaccinations and medical check-ups.</p></li>
+                <li><p>Complete visa and travel documents.</p></li>
+                <li><p>Learn the rituals and dua's.</p></li>
+              </ul>
+            </div>
+            <h3 class="text-gold my-3" data-i18n="hajj.steps_title">Step-by-step Rituals</h6>
+            <ol>
+              <li><p>Ihram</p></li>
+              <li><p>Tawaf</p></li>
+              <li><p>Sa'i</p></li>
+              <li><p>Mina</p></li>
+              <li><p>Arafat</p></li>
+              <li><p>Muzdalifah</p></li>
+              <li><p>Rami</p></li>
+              <li><p>Qurbani</p></li>
+              <li><p>Farewell Tawaf</p></li>
+            </ol>
+
+            <h2 class="text-gold  my-3" data-i18n="hajj.steps_overview">The 19 Steps of Hajj in Detail</h2>
+             <p class="card-text"></p>  
+            <h3 class="text-gold my-5 text-center">Day 1: 8th Dhul Hijjah (Mina)</h3>
+
+            <h3 class="text-gold my-5" data-i18n="hajj.step1_title">Step 1: Entering the State of Ihram</h3>
+      <p class="text-card text-align my-3" data-i18n="hajj.step1_desc">Entering the state of Ihram is the first and most important step of Hajj. Before crossing the Miqat, pilgrims make the intention (Niyyah) to perform Hajj and wear the special Ihram clothing. Men wear two simple white unstitched cloths, while women wear modest Islamic dress. Pilgrims then begin reciting the Talbiyah, declaring their response to Allah's call.</p>
+
+
+           
+            <div class="quran-box my-5">
+              <h2>"Recite the Talbiyah"</h2>
+
+              <p class="">
+لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ
+              </p>
+
+
+
+              <p class="reference">
+                Hadith | Bukhari and Muslim
+              </p>
+            </div>
+
+            <h3 class="text-gold my-5" data-i18n="hajj.step2_title">Step 2: Making the Intention (Niyyah)</h3>
+
+   <p class="card-text my-5">The second step of Hajj is making the Niyyah (intention). Before beginning the rituals of Hajj, every pilgrim sincerely intends in their heart to perform Hajj only for the sake of Allah. Niyyah is an essential act of worship because every action in Islam is judged by its intention. After making the intention, pilgrims continue reciting the Talbiyah as they begin their sacred journey.</p>  
+
+
+            <div class="quran-box my-5">
+               <h2>"Dua / Niyyah for Hajj"</h2>
+
+              <p class="my-5">
+              اللَّهُمَّ إِنِّي أُرِيدُ الْحَجَّ فَيَسِّرْهُ لِي وَتَقَبَّلْهُ مِنِّي
+              </p>
+
+
+              <p class="reference">
+               Meaning
+
+"O Allah, I intend to perform Hajj. Make it easy for me and accept it from me."
+              </p>
+            </div>
+
+
+
+
+
+
+
+            </h3>
+
+            <h3 class="text-gold my-3" data-i18n="hajj.step3_title">Step 3: Reciting the Talbiyah</h3>
+              
+            <p class="text-card my-5">The third step of Hajj is continuously reciting the Talbiyah after entering the state of Ihram. It is a declaration of responding to Allah's call and showing complete devotion during the sacred journey. Pilgrims repeat the Talbiyah frequently while traveling to Makkah until they reach the Holy Kaaba. This act keeps the heart focused on Allah and reminds the pilgrim of the purpose of Hajj.</p>  
+            
+             <h3 class="text-gold  my-3">Talbiyah (The Hajj Prayer)</h3>
+            <div class="quran-box my-3">
+               <h2>"Recite the Talbiyah"</h2>
+
+              <p class="">
+               لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ
+              </p>
+
+
+
+              <p class="reference">
+               Meaning
+
+"Here I am, O Allah, here I am. You have no partner, here I am. All praise, blessings and kingdom belong to You. You have no partner."
+              </p>
+            </div>
+
+
+            <h3 class="text-gold my-3" data-i18n="hajj.step4_title">Step 4: Arriving in Makkah</h3>
+               <p class="text-card my-3">The fourth step of Hajj is arriving in Makkah, the holiest city in Islam. When pilgrims reach Makkah, they feel deep gratitude and excitement as they see the sacred Kaaba for the first time. After reaching their accommodation, they prepare themselves spiritually and physically for the next important ritual, Tawaf. Pilgrims should enter Makkah with humility, respect, and continuous remembrance of Allah.</p>  
+
+            <div class="quran-box">
+              <h2>"Dua for Entering Makkah"</h2>
+
+             
+<p class="my-5"> اللَّهُمَّ هَذَا حَرَمُكَ وَأَمْنُكَ، فَحَرِّمْ لَحْمِي وَدَمِي عَلَى النَّارِ، وَآمِنِّي مِنْ عَذَابِكَ يَوْمَ تَبْعَثُ عِبَادَكَ، وَاجْعَلْنِي مِنْ أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ></p>
+
+
+              <p class="reference">
+               Meaning
+"O Allah, this is Your sacred sanctuary and place of peace, so protect me from the Hellfire and grant me safety from Your punishment on the Day You resurrect Your servants."
+
+              </p>
+            </div>
+            <h3 class="text-gold my-3">Step 5: Performing Tawaf al-Qudum (Arrival Tawaf)</h3>
+               <p class="text-card my-3">The fifth step of Hajj is performing Tawaf al-Qudum, also known as the Arrival Tawaf. After reaching Makkah, pilgrims go to the Holy Kaaba and circle it seven times in an anti-clockwise direction. This act is done with deep love, respect, and devotion to Allah. Tawaf represents unity, as all Muslims move together in harmony around the Kaaba, the house of Allah.
+
+During Tawaf, pilgrims should stay in a state of purity (wudu), make sincere duas, and remember Allah continuously. After completing seven rounds, they pray two Raka'ahs near Maqam Ibrahim if possible.</p>
+
+     
+
+
+               <h3 class="text-gold my-3">How to Perform Tawaf</h3>
+            <ol>
+              <li><p>Make wudu (cleanliness).</p></li>
+              <li><p>Start from Hajar al-Aswad (Black Stone).</p></li>
+              <li><p>Intention (Niyyah) for Tawaf.'</p></li>
+              <li><p>Walk anti-clockwise around Kaaba (7 rounds).</p></li>
+              <li><p>In each round, make dua, zikr, or Quran recitation.</p></li>
+              <li><p>After 7 rounds, pray 2 Raka'ahs behind Maqam Ibrahim (if possible).</p></li>
+              <li><p>After 7 rounds, pray 2  Raka'ahs behind Maqam Ibrahim (if possible).</p></li>
+       
+            </ol>
+            <h3 class="text-gold my-3">Step 6: Performing Sa'i between Safa and Marwah</h3>
+               <p class="text-card my-3">The sixth step of Hajj is performing Sa'i, which means walking between the hills of Safa and Marwah seven times. This act reminds us of Hazrat Hajra (RA), who ran between these hills in search of water for her son Hazrat Ismail (AS). It is a powerful symbol of patience, trust in Allah, and hope.
+
+The sixth step of Hajj is performing Sa'i, which means walking between the hills of Safa and Marwah seven times. This act reminds us of Hazrat Hajra (RA), who ran between these hills in search of water for her son Hazrat Ismail (AS). It is a powerful symbol of patience, trust in Allah, and hope. Pilgrims start Sa'i from Safa and walk towards Marwah, completing seven rounds in total. Men are encouraged to walk briskly between the green lights, while women walk at a normal pace. During Sa'i, pilgrims make dua, remember Allah, and reflect on the struggle and mercy of Allah.            
+            <div class="quran-box my-5">
+                 <h2>"Pilgrims can recite any dua, zikr, or Quranic verses"</h2>
+
+             <p class="my-5">
+رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ
+
+             </p>
+
+
+
+              <p class="reference">
+               Meaning
+
+"Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."
+            </div>
+
+            <h3></h3>
+                         <h3 class="text-gold my-3">How to Perform Sa'i</h3>
+            <ol>
+    <li><p>Make wudu (recommended).</p></li>
+    <li><p>Go to Mount Safa and make intention for Sa'i.</p></li>
+    <li><p>Face the Kaaba and recite dua:</p></li>
+    <li><p>Walk anti-clockwise around Kaaba (7 rounds).</p></li>
+    <li><p>"Inna as-Safa wal-Marwah min sha'a'irillah..."</p></li>
+    <li><p>Start walking towards Marwah (1st round).</p></li>
+    <li><p>Start walking towards Marwah (1st round).</p></li>
+    <li><p>Complete 7 rounds (Safa to Marwah = 1, Marwah to Safa = 2, etc.).</p></li>
+    <li><p>Men walk briskly between green light markers.</p></li>
+    <li><p>Make dua, zikr, and ask Allah for forgiveness during the walk.</p></li>
+    <li><p>End Sa'i at Marwah..</p></li>
+
+            </ol>
+
+
+<h3 class="text-gold my-3">Step 7: Staying in Mina</h3>
+               <p class="text-card my-3">The seventh step of Hajj is staying in Mina, a valley near Makkah. Pilgrims arrive in Mina on the 8th of Dhul Hijjah and spend the day and night there in worship, prayer, and remembrance of Allah. This stay is an important preparation for the most significant day of Hajj, the Day of Arafat.
+
+In Mina, pilgrims live in simple tents, which reminds them of equality, simplicity, and unity. They spend their time in Quran recitation, dua, and reflection, preparing spiritually for the next dayÃ¢â‚¬â„¢s journey to Arafat.</p>  
+            
+        <h3 class="text-gold my-3">Method of Staying in Mina</h3>
+            <ol>
+            <li><p>On 8th Dhul Hijjah, travel from Makkah to Mina.</p></li>
+    <li><p>your designated tent.</p></li>
+              <li><p>Make intention for worship and obedience.</p></li>
+              <li><p>Perform 5 daily prayers in Mina.</p></li>
+              <li><p>Spend time in Quran, zikr, and dua.</p></li>
+              <li><p>Avoid unnecessary conversations and focus on spirituality.</p></li>
+             
+              <li><p>Drink Zamzam water after completion.</p></li>
+       
+            </ol>
+
+
+
+
+          <h3 class="text-gold my-3 text-center">Day 2: 9th Dhul Hijjah (Arafat & Muzdalifah)</h3>
+<h3 class="text-gold my-3">Step 8: Standing at Arafat (Wuquf)</h3>
+               <p class="text_muted my-3">The eighth step of Hajj is Standing at Arafat (Wuquf), which takes place on the 9th of Dhul Hijjah. It is the most important pillar of Hajj, and without it, Hajj is not valid. Pilgrims gather on the plain of Arafat from noon until sunset, spending their time in sincere dua, repentance, remembrance of Allah, and seeking His mercy and forgiveness.
+
+The Day of Arafat is a day of immense blessings. Pilgrims raise their hands in prayer, ask Allah for forgiveness, and pray for themselves, their families, and the entire Muslim Ummah. It is a day of hope, mercy, and spiritual renewal.</p>  
+               <h3 class="text-gold my-5 ">Dua for the Day of Arafat</h3>
+            <div class="quran-box my-3">
+             <h2>"Dua"</h2>
+
+             <p class=" my-3">لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+
+              <p class="reference">
+               Meaning
+
+"There is no god except Allah alone. He has no partner. To Him belongs all sovereignty and all praise, and He has power over all things."
+              </p>
+            </div>
+       <h3 class="text-gold my-3">Method of Standing at Arafat</h3>
+            <ol>
+              <li><p>Travel from Mina to Arafat after sunrise on the 9th of Dhul Hijjah.</p>
+
+
+
+
+
+</li>
+              <li><p>Stay within the boundaries of Arafat until sunset.</p></li>
+              <li><p>Perform Dhuhr and Asr prayers as guided by your Hajj group.</p></li>
+              <li><p>Raise your hands and make heartfelt dua</p></li>
+              <li><p>Recite the Talbiyah, Quran, and engage in zikr.</p></li>
+              <li><p>Seek Allah's forgiveness with sincerity and repentance.</p></li>
+              <li><p>After sunset, leave Arafat peacefully and travel to Muzdalifah</p></li>
+       
+            </ol>
+
+<h3 class="text-gold my-3">Step 9: Spending the Night in Muzdalifah</h3>
+               <p class="text-card my-3">After sunset on the 9th of Dhul Hijjah, pilgrims leave Arafat and travel to Muzdalifah. They spend the night there under the open sky, remembering Allah, making dua, and resting before the next day's rituals. In Muzdalifah, pilgrims also collect small pebbles that will be used for the Ramy (stoning of the Jamarat) in Mina.
+
+The stay in Muzdalifah is a time of peace, reflection, and gratitude. Pilgrims perform prayers, engage in dhikr, and prepare spiritually for the remaining rites of Hajj.</p>  
+
+   <h3 class="text-gold  my-4">Dua for Muzdalifah</h3>
+            <div class="quran-box my-3">
+             <h2>"Dua"</h2>
+
+             <p class="">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ
+
+
+
+              <p class="reference">
+               Meaning
+
+Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire"
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Staying in Muzdalifah</h3>
+            <ol>
+            <li><p>Leave Arafat after sunset.</p></li>
+    <li><p>.Reach Muzdalifah peacefully.</p></li>
+              <li><p>Perform Maghrib and Isha prayers.</p></li>
+              <li><p>Spend the night in worship, dua, and rest.</p></li>
+              <li><p>Collect small clean pebbles for Ramy.</p></li>
+              <li><p>Offer Fajr prayer in Muzdalifah.</p></li>
+              <li><p>Leave for Mina after Fajr to continue the next rituals</p></li>
+       
+            </ol>
+
+
+
+          <h3 class="text-gold my-3 text-center">Day 3: 10th Dhul Hijjah (Eid al-Adha)</h3>
+
+            <h3 class="text-gold my-3">Step 10: Collecting Pebbles for Ramy</h3>
+
+               <p class="text-card my-3">The tenth step of Hajj is collecting pebbles for Ramy (the stoning ritual). Pilgrims collect small, clean pebbles from Muzdalifah or Mina to use for throwing at the Jamarat. This ritual symbolizes rejecting the temptations of Satan and remaining firm in obedience to Allah. The pebbles should be small and easy to throw.
+
+Pilgrims gather the required number of pebbles carefully and keep them in a small bag or pouch for the upcoming Ramy ritual.</p>  
+
+   <h3 class="text-gold  my-5"> Dua While Collecting Pebbles</h3>
+            <div class="quran-box my-3">
+              <h2>"Dua"</h2>
+
+             <p class="">رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، وَتَمِّمْ بِالْخَيْرِ
+</p>            
+
+
+
+
+              <p class="reference">
+               Meaning
+
+"My Lord, make it easy and do not make it difficult, and complete it with goodness."
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Collecting Pebbles</h3>
+            <ol>
+            <li>
+<p>Collect the pebbles from Muzdalifah (or Mina if needed).</p></li>
+    <li><p>Choose small, clean pebbles, about the size of a chickpea..</p></li>
+              <li><p>Count the required number of pebbles (according to your Hajj plan).</p></li>
+              <li><p>Keep them in a small bag or pouch..</p></li>
+              <li><p>Prepare to use them for Ramy at the Jamarat.</p></li>
+              <li><p>Continue remembering Allah and making dua</p></li>
+            
+       
+            </ol>
+
+ 
+            <h3 class="text-gold my-3">Step 11: Stoning Jamrat al-Aqabah</h3>
+               <p class="text-card my-3">The eleventh step of Hajj is Stoning Jamrat al-Aqabah (Ramy). On the 10th of Dhul Hijjah (Eid al-Adha), pilgrims throw seven small pebbles at Jamrat al-Aqabah, the largest of the three Jamarat in Mina. This ritual commemorates the obedience of Prophet Ibrahim (AS), who rejected the temptations of Satan by throwing stones at him.
+
+As each pebble is thrown, pilgrims remember Allah and renew their commitment to avoid sin and remain steadfast in faith. The ritual symbolizes rejecting evil and strengthening one's devotion to Allah.</p>  
+
+   <h3 class="text-gold  my-3 "> Dua / Takbeer During Ramy</h3>
+            <div class="quran-box my-5">
+              <h2>"Dua"</h2>
+
+             <p>للّٰهُ أَكْبَرُ  </p>
+            
+
+
+
+              <p class="reference">
+               Meaning
+
+"Allah is the Greatest".
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Stoning Jamrat al-Aqabah:-</h3>
+            <ol>
+            <li>
+<p>Go to Jamrat al-Aqabah in Mina.</p>
+
+
+
+
+</li>
+    <li><p>.Hold one pebble in your hand.</p></li>
+              <li>
+<p>Face the Jamrah and throw one pebble at a time.</p></li>
+              <li><p>Say "Allahu Akbar" with each throw..</p></li>
+              <li><p>Repeat until all 7 pebbles have been thrown.</p></li>
+              <li><p>Make dua and thank Allah after completing the ritual.</p></li>
+             
+              <li><p>Proceed to the next Hajj ritual, Qurbani (Sacrifice).</p></li>
+       
+            </ol>
+
+
+            <h3 class="text-gold my-3">Step 12: Offering the Sacrifice (Qurbani)</h3>
+              <p class="text-card my-3">The twelfth step of Hajj is offering the Sacrifice (Qurbani) on the 10th of Dhul Hijjah (Eid al-Adha). This ritual honors the obedience of Prophet Ibrahim (AS), who was willing to sacrifice his son in submission to Allah's command. Allah replaced the sacrifice with a ram, and Muslims commemorate this act by offering an approved animal as Qurbani.
+
+Today, many pilgrims arrange Qurbani through authorized services, ensuring that the sacrifice is performed correctly according to Islamic guidelines. The meat is distributed to those in need, promoting charity, compassion, and gratitude.</p>  
+
+   
+   <h3 class="text-gold  my-3">Dua Before Qurbani</h3>
+            <div class="quran-box my-3">
+              <h2>"Dua"</h2>
+
+             <p class="">بِسْمِ اللّٰهِ، وَاللّٰهُ أَكْبَرُ، اللّٰهُمَّ هَذَا مِنْكَ وَلَكَ</p>
+            
+
+
+
+              <p class="reference">
+               Meaning
+"In the name of Allah, Allah is the Greatest. O Allah, this is from You and for You."
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Offering Qurbani:-</h3>
+            <ol>
+            <li><p>Complete the Ramy (stoning of Jamrat al-Aqabah).</p></li>
+            <li><p>Recite "Bismillahi, Allahu Akbar" before the sacrifice.</p></li>
+            <li><p>Ensure the sacrifice is carried out correctly.</p></li>
+            <li><p>Distribute the meat to the poor, relatives, and others where applicable.</p></li>
+            <li><p>Thank Allah for allowing you to complete this important ritual.</p></li>
+            <li><p>Arrange the sacrifice through an authorized service or perform it according to Islamic rules.</p></li>
+            </ol>
+
+ 
+            <h3 class="text-gold my-3">Step 13: Shaving or Trimming the Hair (Halq or Taqsir)</h3>
+               <p class="text-card my-3">The thirteenth step of Hajj is Halq or Taqsir, which means shaving or trimming the hair after completing the sacrifice (Qurbani). Men may either shave their heads completely (Halq) or trim their hair (Taqsir), while women trim only a small portion of their hair, approximately the length of a fingertip.
+
+This ritual symbolizes purification, humility, and the completion of an important stage of Hajj. After Halq or Taqsir, many of the restrictions of Ihram are lifted, allowing pilgrims to continue the remaining rituals with ease.</p>  
+
+   <h3 class="text-gold  my-5">There is no fixed obligatory dua for shaving or trimming the hair. Pilgrims may make any sincere dua</h3>
+              <div class="quran-box my-3">
+              <h2>"Dua After Halq or Taqsir"</h2>
+
+             <p class="">اللَّهُمَّ تَقَبَّلْ مِنِّي، وَاغْفِرْ لِي ذُنُوبِي، وَارْحَمْنِي، وَاهْدِنِي إِلَى صِرَاطِكَ الْمُسْتَقِيمِ </p>
+            
+
+
+
+              <p class="reference">
+               Meaning
+
+"O Allah, accept this from me, forgive my sins, have mercy on me, and guide me to Your straight path."
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Halq or Taqsir:-</h3>
+            <ol>
+              <li><p>Complete the Qurbani first.</p></li>
+              <li><p>Men either shave the entire head (Halq) or trim the hair (Taqsir).</p></li>
+              <li><p>Women trim only a small portion of their hair (about a fingertip's length).</p></li>
+              <li><p>Thank Allah after completing the ritual.</p></li>
+              <li><p>Many of the Ihram restrictions are lifted after this step.</p></li>
+              <li><p>Prepare for the next ritual, Tawaf al-Ifadah.</p></li>
+            </ol>
+
+
+            <h3 class="text-gold my-3">Step 14: Performing Tawaf al-Ifadah</h3>
+                <p class="text-card my-3">The fourteenth step of Hajj is Tawaf al-Ifadah, one of the essential pillars of Hajj. After completing Ramy, Qurbani, and Halq or Taqsir, pilgrims return to the Holy Kaaba to perform seven rounds of Tawaf. This Tawaf represents devotion, gratitude, and the completion of one of the most important obligations of Hajj.
+
+During Tawaf al-Ifadah, pilgrims remember Allah, recite the Quran, and make sincere supplications. After completing the seven circuits, they offer two Rak'ahs of prayer if possible and drink Zamzam water before continuing the remaining rituals.</p>  
+
+
+     <h3 class="text-gold my-3">Method of Tawaf al-Ifadah:-</h3>
+    
+     <ol>
+       <li><p>Return to the Holy Kaaba after completing Ramy, Qurbani, and Halq or Taqsir.</p></li>
+       <li><p>Make the intention (Niyyah) for Tawaf al-Ifadah.</p></li>
+       <li><p>Begin at Hajar al-Aswad.</p></li>
+       <li><p>Complete 7 anti-clockwise rounds around the Kaaba.</p></li>
+       <li><p>Make dua, recite the Quran, and remember Allah during Tawaf.</p></li>
+       <li><p>Offer 2 Rak'ahs behind Maquam Ibrahim if possible.</p></li>
+       <li><p>Drink Zamzam water and continue with the remaining Hajj rituals.</p></li>  
+     </ol>
+ 
+            <h3 class="text-gold my-3">Step 15: Performing Sa'i (if required)</h3>
+               <p class="text-card my-3">The fifteenth step of Hajj is performing Sa'i, if it is still required according to the type of Hajj being performed. Pilgrims walk between the hills of Safa and Marwah seven times, following the example of Hazrat Hajra (RA), who searched for water for her son Hazrat Ismail (AS). This ritual reflects patience, trust in Allah, and perseverance.
+
+During Sa'i, pilgrims remember Allah, recite the Quran, and make sincere duas. It is a time to reflect on Allah's mercy and strengthen one's faith while completing another important rite of Hajj.</p>  
+
+
+     <h3 class="text-gold my-3">Method of Sa'i:-</h3>
+
+     <ol>
+      <li><p>Go to Mount Safa and make the intention (Niyyah).</p></li>
+      <li><p>Face the Holy Kaaba and make dua.</p></li>
+      <li><p>Walk from Safa to Marwah (1st round).</p></li>
+      <li><p>Walk back from Marwah to Safa (2nd round).</p></li>
+      <li><p>Continue until 7 rounds are completed.</p></li>
+      <li><p>Men walk briskly between the green marker lights, while women walk at a normal pace.</p></li>
+      <li><p>Finish the 7th round at Marwah and make dua.</p></li>
+    </ol>
+
+
+ 
+            <h3 class="text-gold my-3">Step 16: Returning to Mina</h3>
+              <p class="text-card my-3">The sixteenth step of Hajj is returning to Mina after completing Tawaf al-Ifadah and SaÃ¢â‚¬â„¢i. Pilgrims go back to Mina to continue the remaining days of Hajj. This period is spent in worship, remembrance of Allah, and performing the remaining Ramy (stoning of the Jamarat) over the next days.
+
+In Mina, pilgrims live in tents and maintain a simple lifestyle, focusing on prayer, patience, and spiritual reflection. This step helps strengthen discipline and devotion before completing Hajj.</p>  
+
+
+     <h3 class="text-gold my-3">Method of Returning to Mina:-</h3>
+
+     <ol>
+      <li><p>After completing Tawaf al-Ifadah and Sa'i, travel back to Mina.</p></li>
+      <li><p>Settle in your assigned tent.</p></li>
+      <li><p>Continue performing Ramy at the Jamarat each day.</p></li>
+      <li><p>Spend time in prayer, Quran recitation, and dhikr.</p></li>
+      <li><p>Avoid unnecessary activities and stay focused on worship.</p></li>
+      <li><p>Prepare for the final days of Hajj.</p></li>
+    </ol>
+            <h3 class="text-gold my-3 text-center">Day 4: 11th Dhul Hijjah (First Day of Tashreeq)</h3>
+ 
+            <h3 class="text-gold my-3">Step 17: Stoning the Three Jamarat</h3>
+             <p class="text-card my-3">The seventeenth step of Hajj is stoning the three Jamarat in Mina. Pilgrims throw small pebbles at Jamarat al-Sughra (small), Jamarat al-Wusta (middle), and Jamarat al-Aqabah (large) over the days of 11th, 12th, and 13th Dhul Hijjah (depending on their Hajj plan). This ritual represents rejecting Satan and all forms of evil.
+
+Each pebble is thrown with focus, reminding the pilgrim to stay firm in faith and avoid sin. After completing the stoning, pilgrims make dua and continue their worship in Mina.
+            </p>
+
+
+   <h3 class="text-gold  my-3">Dua During Ramy</h3>
+            <div class="quran-box my-3">
+              <h2>"Dua During Ramy"</h2>
+
+             <p class="">اللّٰهُ أَكْبَرُ </p>
+
+
+
+              <p class="reference">
+               Meaning
+
+"Allah is the Greatest.".
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Stoning the Jamarat:-</h3>
+            <ol>
+              <li><p>Go to the Jamarat area in Mina.</p></li>
+              <li><p>Start with Jamarat al-Sughra (small pillar).</p></li>
+              <li><p>Throw 7 small pebbles, one by one.</p></li>
+              <li><p>Say "Allahu Akbar" with each throw.</p></li>
+              <li><p>Make dua after completing the first Jamrah.</p></li>
+              <li>
+                <p>Repeat the same process for:</p>
+                <ul>
+                  <li><p>1- Jamarat al-Wusta (middle)</p></li>
+                  <li><p>2- Jamarat al-Aqabah (large)</p></li>
+                </ul>
+              </li>
+              <li>
+                <p>Stay calm, focused, and patient throughout the ritual.</p>
+              </li>
+            </ol>
+           
+
+            <h3 class="text-gold my-3 text-center">Day 5: 12th Dhul Hijjah (Second Day of Tashreeq)</h3>
+ 
+            <h3 class="text-gold my-3">Step 18: Spending the Final Days in Mina</h3>
+             <p class="text-card my-3">The eighteenth step of Hajj is spending the final days in Mina after completing the stoning of the Jamarat. Pilgrims stay in Mina on the 11th, 12th, and sometimes 13th of Dhul Hijjah, continuing worship, remembrance of Allah, and completing the remaining Ramy (stoning ritual) if needed.
+
+These days are known as the Ayyam al-Tashreeq (Days of Remembrance). Pilgrims spend their time in prayer, Quran recitation, takbeer, and seeking forgiveness. It is a peaceful period that helps strengthen faith before leaving Mina.</p>  
+
+   
+   <h3 class="text-gold my-3 ">Dua for Final Days in Mina</h3>
+            <div class="quran-box my-3">
+              <h2>"Dua"</h2>
+
+             <p class="">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ </p>
+            
+
+
+
+              <p class="reference">
+               Meaning
+
+"Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself. Indeed, You are the Bestower."
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Spending Final Days in Mina:-</h3>
+            <ol>
+            <li>
+<p>Stay in your tent in Mina during the remaining days.</p>
+
+
+
+
+</li>
+    <li><p>Engage in dhikr, takbeer, and Quran recitation.</p></li>
+            <li><p> Perform Ramy at the Jamarat daily if required.</p> </li>
+              <li><p>Make frequent dua and seek forgiveness.</p></li>
+              <li><p>Spend time in reflection and gratitude.</p></li>
+              <li><p>Follow your Hajj group schedule carefully.</p></li>
+     
+       
+            </ol>
+
+
+            <h3 class="text-gold my-3 text-center">Day 6: 13th Dhul Hijjah</h3>
+            
+            <h3 class="text-gold my-3">Step 19: Performing Tawaf al-Wada (Farewell Tawaf)</h3>
+               <p class="text-card my-3">The nineteenth and final step of Hajj is Tawaf al-Wada (Farewell Tawaf). This is performed when pilgrims are about to leave Makkah after completing all the rituals of Hajj. It is a final farewell to the Holy Kaaba, filled with emotion, gratitude, and prayers for acceptance.
+
+Pilgrims perform seven rounds around the Kaaba, thanking Allah for allowing them to complete Hajj. This Tawaf is a way to end the journey with sincerity and to ask Allah to accept all the worship performed during Hajj.</p>  
+
+   <h3 class="text-gold  my-3 ">Dua for Tawaf al-Wada</h3>
+            <div class="quran-box my-3">
+              <h2>"Dua"</h2>
+
+             <p class="">رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ۝ وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ </p>
+            
+
+
+
+              <p class="reference">
+               Meaning
+
+"Our Lord, accept (this act) from us. Indeed, You are the All-Hearing, the All-Knowing. And accept our repentance. Indeed, You are the Accepting of Repentance, the Most Merciful."
+              </p>
+            </div>
+
+     <h3 class="text-gold my-3">Method of Tawaf al-Wada:-</h3>
+            <ol>
+              <li><p>Prepare to leave Makkah after completing Hajj.</p></li>
+              <li><p>Make the intention (Niyyah) for Farewell Tawaf</p></li>
+              <li><p>Perform 7 rounds around the Kaaba.</p></li>
+              <li><p>Make dua, istighfar, and express gratitude.</p></li>
+              <li><p>Pray 2 Raka'ahs after completing Tawaf.</p></li>
+              <li><p>Leave Makkah with a heart full of faith and hope.</p></li>
+            </ol>
+
+            <div class="row g-4 align-items-stretch my-5">
+              <div class="col-lg-6">
+                <div class="glass h-100 text-center" style="padding:35px;">
+                  <div class="d-flex flex-column justify-content-center h-100">
+                    <h6 class="text-gold mb-4">Important Tips & Checklist</h6>
+                    <ul class="list-unstyled text-gold mx-auto" style="max-width:320px;">
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Carry copies of documents</span></li>
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Comfortable shoes and light clothing</span></li>
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Water bottle and sunscreen</span></li>
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Keep emergency contacts handy</span></li>
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Stay with your travel group</span></li>
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Carry a small first-aid kit</span></li>
+                      <li class="d-flex align-items-start mb-3"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Keep your phone charged</span></li>
+                      <li class="d-flex align-items-start"><span class="me-3 mt-1" style="width:1.5rem;text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Follow local guidelines</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="card h-100 text-center p-3 shadow-sm border-2">
+                  <div class="card-body d-flex flex-column justify-content-center align-items-center h-100">
+                    <h5 class="text-gold my-5">Quick Checklist</h5>
+                    <ul class="list-unstyled mt-3 text-gold text-start mx-auto" style="max-width:280px;">
+                      <li class="d-flex align-items-center justify-content-start mb-2"><span class="me-2" style="width:1.5rem; text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Passport & Visa</span></li>
+                      <li class="d-flex align-items-center justify-content-start mb-2"><span class="me-2" style="width:1.5rem; text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Flight & Hotel Info</span></li>
+                      <li class="d-flex align-items-center justify-content-start"><span class="me-2" style="width:1.5rem; text-align:center;"><i class="bi bi-check-circle-fill text-success"></i></span><span>Medication</span></li>
+                    </ul>
+                    <a class="btn btn-gold btn-sm mt-4" href="contact.html">Book Now</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h1 class="text-gold text-center my-5">A Blessed Journey Comes to an End</h1>
+
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- Footer (copied from homepage to keep theme consistent) -->
+    <footer class="sh-footer">
+      <div class="container">
+        <div class="foot-grid">
+          <div>
+            <div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+            <p class="muted" style="font-size:.9rem" data-i18n="foot.tag">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah Ã¢â‚¬â€ verified packages, AI guidance and pilgrim tools in one place.</p>
+          </div>
+          <div>
+            <h5 data-i18n="foot.quick">Journey</h5>
+            <ul>
+              <li><a href="packages.html" data-i18n="foot.link_hajj">Hajj Packages</a></li>
+              <li><a href="packages.html" data-i18n="foot.link_umrah">Umrah Packages</a></li>
+              <li><a href="tools.html" data-i18n="foot.link_tools">Pilgrim Tools</a></li>
+              <li><a href="contact.html" data-i18n="foot.link_contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5 data-i18n="foot.pages">Support</h5>
+            <ul>
+              <li><a href="hajj-guide.html" data-i18n="foot.link_hajj_guide">Hajj Guide</a></li>
+              <li><a href="umrah-guide.html" data-i18n="foot.link_umrah_guide">Umrah Guide</a></li>
+              <li><a href="index.html#faq" data-i18n="foot.link_faq">FAQ</a></li>
+              <li><a href="contact.html" data-i18n="foot.link_contact_us">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5 data-i18n="foot.connect">Connect</h5>
+            <ul>
+              <li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i><span data-i18n="contact.info.email">hello@safareharam.com</span></a></li>
+              <li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i><span data-i18n="contact.info.phone">+966 5000 00000</span></a></li>
+              <li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i><span data-i18n="foot.link_contact_us">WhatsApp Support</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bot" data-i18n="foot.rights">Ã‚Â© 2026 Safar-e-Haram. Crafted with reverence. All packages are operated by licensed Saudi Ministry-approved agencies.</div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/i18n.js"></script>
+    <script src="js/scroll-reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  </html>
+
+
+

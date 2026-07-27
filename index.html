@@ -1,0 +1,721 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safar-e-Haram  Digital Companion for Hajj & Umrah</title>
+<meta name="description" content="AI-powered Hajj & Umrah guidance, verified packages, women & senior support.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="homepage">
+
+
+<!-- Navbar (copied from index.html, adjusted Packages link) -->
+
+<nav class="sh-navbar" data-no-i18n>
+  <div class="nav-shell">
+    <a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="hajj-guide.html">Hajj Guide</a></li>
+      <li><a href="umrah-guide.html">Umrah Guide</a></li>
+
+      <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+            <li><a href="agent.html" >Agent</a></li>
+
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+    
+      <a href="login.html" class="auth-link" data-auth="guest">Login</a>
+      <a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+      <a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+        <i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+      </a>
+      <a href="#" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section class="hero">
+  <div class="hero-bg"><img src="images/hero-kaaba.jpg" alt="Holy Kaaba"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="trust-pill"><i class="fa-solid fa-shield-halved"></i> <span data-i18n="home.trust">Trusted by 120,000+ Pilgrims Worldwide</span></div>
+      <h1><span data-i18n="home.h1_a">Your Complete</span> <span class="gold-text" data-i18n="home.h1_b">Digital Companion</span> <span data-i18n="home.h1_c">for Hajj & Umrah</span></h1>
+      <p class="lead" data-i18n="home.lead">Guiding every pilgrim through every sacred step â€” intelligent assistance, personalized planning, and verified packages in one elegant platform.</p>
+      <div class="hero-actions">
+        <a href="hajj-guide.html" class="btn btn-gold btn-lg"><i class="fa-solid fa-kaaba"></i> <span data-i18n="home.cta_start">Start Your Journey</span></a>
+        <a href="packages.html" class="btn btn-outline btn-lg"><span data-i18n="home.cta_explore">Explore Packages</span></a>
+      </div>
+      <div class="hero-icon-ring">
+        <div class="hero-icon-circle outer"></div>
+        <div class="hero-icon-circle middle"></div>
+        <div class="hero-icon-circle inner"></div>
+        <div class="hero-icon-center"><i class="fa-solid fa-mosque"></i></div>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><h3 data-target="120" data-suffix="K+">0</h3><p data-i18n="home.stat1">Pilgrims Guided</p></div>
+        <div class="stat"><h3 data-target="48">0</h3><p data-i18n="home.stat2">Countries</p></div>
+        <div class="stat"><h3 data-target="99" data-suffix="%">0</h3><p data-i18n="home.stat3">Satisfaction</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pilgrim Guide (inline section integrated into main site) -->
+<section class="section section-dark" id="pilgrim-guide">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="home.pguide_eyebrow">Pilgrim Guide</span>
+      <h2 data-i18n="home.pguide_title">Hajj &amp; Umrah Guidance â€” Practical Steps &amp; Checklists</h2>
+      <p class="muted" data-i18n="home.pguide_lead">Concise rituals, preparations and special guidance for women and seniors â€” all in one place.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="glass">
+        <div class="card-icon"><i class="fa-solid fa-kaaba"></i></div>
+        <h4 data-i18n="home.pguide.hajj.title">Hajj Guide</h4>
+        <p data-i18n="home.pguide.hajj.desc">Introduction, preparation, and step-by-step rituals: Ihram, Tawaf, Sa'i, Mina, Arafat, Muzdalifah, Rami, Qurbani and Farewell Tawaf.</p>
+        <ul class="check-list">
+          <li data-i18n="home.pguide.hajj.li1"><i class="fa-solid fa-check"></i> Vaccinations &amp; documents</li>
+          <li data-i18n="home.pguide.hajj.li2"><i class="fa-solid fa-check"></i> Comfortable clothing &amp; hydration</li>
+          <li data-i18n="home.pguide.hajj.li3"><i class="fa-solid fa-check"></i> Copies of passport &amp; emergency contacts</li>
+        </ul>
+      </article>
+
+      <article class="glass">
+        <div class="card-icon"><i class="fa-solid fa-mosque"></i></div>
+        <h4 data-i18n="home.pguide.umrah.title">Umrah Guide</h4>
+        <p data-i18n="home.pguide.umrah.desc">Quick Umrah walkthrough: Ihram &amp; Niyyah, Tawaf, Sa'i and Halq/Taqsir â€” suitable any time of year.</p>
+        <ul class="check-list">
+          <li data-i18n="home.pguide.umrah.li1"><i class="fa-solid fa-check"></i> Confirm visas &amp; travel plans</li>
+          <li data-i18n="home.pguide.umrah.li2"><i class="fa-solid fa-check"></i> Avoid midday heat</li>
+        </ul>
+      </article>
+
+      <article class="glass">
+        <div class="card-icon"><i class="fa-solid fa-person-dress"></i></div>
+        <h4 data-i18n="home.pguide.women.title">Women Guide</h4>
+        <p data-i18n="home.pguide.women.desc">Women-specific rulings, Ihram guidance, menstruation advice and safety recommendations.</p>
+        <ul class="check-list">
+          <li data-i18n="home.pguide.women.li1"><i class="fa-solid fa-check"></i> Pack sanitary supplies &amp; medications</li>
+          <li data-i18n="home.pguide.women.li2"><i class="fa-solid fa-check"></i> Travel in trusted groups</li>
+        </ul>
+      </article>
+
+      <article class="glass">
+        <div class="card-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h4 data-i18n="home.pguide.senior.title">Senior Guide</h4>
+        <p data-i18n="home.pguide.senior.desc">Health preparations, mobility assistance, accommodation advice, hydration and emergency support.</p>
+        <ul class="check-list">
+          <li data-i18n="home.pguide.senior.li1"><i class="fa-solid fa-check"></i> Carry prescriptions &amp; medical notes</li>
+          <li data-i18n="home.pguide.senior.li2"><i class="fa-solid fa-check"></i> Request wheelchair or priority access</li>
+        </ul>
+      </article>
+    </div>
+
+    <div style="margin-top:18px; text-align:center">
+      <a href="hajj-guide.html" class="btn btn-gold btn-sm"><span data-i18n="home.pguide.cta">Read Full Guide</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="home.why_eyebrow">Why Choose Us</span>
+      <h2 data-i18n="home.why_title">Pilgrims deserve clarity, not confusion</h2>
+      <p class="muted" data-i18n="home.why_lead">We partner only with licensed Saudi Ministry-approved operators and verify every package.</p>
+    </div>
+    <div style="max-width:640px;margin:0 auto">
+      <ul class="check-list">
+        <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="home.w1">100% verified, scam-free agencies</span></li>
+        <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="home.w2">Transparent pricing â€” no hidden fees</span></li>
+        <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="home.w3">Day-by-day plan for every duration</span></li>
+        <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="home.w4">Dedicated support for women & seniors</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="home.what_eyebrow">What We Offer</span>
+      <h2 data-i18n="home.what_title">Everything a pilgrim needs, in one place</h2>
+    </div>
+    <div class="grid grid-4 mt-3 my-4">
+      <a href="hajj-guide.html" class="glass"><div class="card-icon"><i class="fa-solid fa-kaaba"></i></div><h4 data-i18n="home.f1_t">Hajj Packages</h4><p data-i18n="home.f1_d">Verified packages from trusted agencies with full day-wise plans.</p><div class="card-action"><span class="card-btn" data-i18n="common.learn_more">View Details</span></div></a>
+      <a href="umrah-guide.html" class="glass"><div class="card-icon"><i class="fa-solid fa-mosque"></i></div><h4 data-i18n="home.f2_t">Umrah Packages</h4><p data-i18n="home.f2_d">Affordable Umrah options for every duration and budget.</p><div class="card-action"><span class="card-btn" data-i18n="common.learn_more">View Details</span></div></a>
+      <a href="umrah-guide.html" class="glass"><div class="card-icon"><i class="fa-solid fa-person-dress"></i></div><h4 data-i18n="home.f3_t">Women Guidance</h4><p data-i18n="home.f3_d">Dedicated rulings, modesty guidance, and safety support.</p><div class="card-action"><span class="card-btn" data-i18n="common.learn_more">View Details</span></div></a>
+      <a href="umrah-guide.html" class="glass"><div class="card-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h4 data-i18n="home.f4_t">Senior Support</h4><p data-i18n="home.f4_d">Wheelchair access, medical aid, and companion services.</p><div class="card-action"><span class="card-btn" data-i18n="common.learn_more">View Details</span></div></a>
+     
+    </div>
+    <div class="grid grid-4 mt-4 my-4">
+      <a href="assistant.html" class="glass h-100 p-4 d-block text-decoration-none">
+        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+        <h4>AI Assistant</h4>
+        <p>Ask Noor any question about rituals, rules, or planning — 24/7.</p>
+        <div class="card-action"><span class="card-btn">View Details</span></div>
+      </a>
+      <a href="agent.html" class="glass h-100 p-4 d-block text-decoration-none">
+        <div class="card-icon"><i class="fa-solid fa-user-tie"></i></div>
+        <h4>Trusted Agents</h4>
+        <p>Connect with reliable travel agents and licensed support for your pilgrimage plans.</p>
+        <div class="card-action"><span class="card-btn">View Agents</span></div>
+      </a>
+      <a href="contact.html" class="glass h-100 p-4 d-block text-decoration-none">
+        <div class="card-icon"><i class="fa-solid fa-headset"></i></div>
+        <h4>Contact Support</h4>
+        <p>Need help with bookings, documents, or guidance? Reach out to our team anytime.</p>
+        <div class="card-action"><span class="card-btn">Contact Us</span></div>
+      </a>
+      <a href="tools.html" class="glass h-100 p-4 d-block text-decoration-none">
+        <div class="card-icon"><i class="fa-solid fa-toolbox"></i></div>
+        <h4>Pilgrim Tools</h4>
+        <p>Use prayer tools, Tawaf counter, and planning features in one place.</p>
+        <div class="card-action"><span class="card-btn">Open Tools</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark gallery-slider-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Sacred Gallery</span>
+      <h2>Moments from the journey</h2>
+      <p class="muted">A moving gallery of sacred places, hospitality, and pilgrim experiences.</p>
+    </div>
+
+    <div class="gallery-slider" aria-label="Home gallery slider">
+      <div class="gallery-slide active">
+        <img src="images/Mina.jpg" alt="Mina during the pilgrimage journey">
+        <div class="gallery-caption">
+          <strong>Mina</strong>
+          <span>Peaceful moments of the sacred journey</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/Tawaf.jpg" alt="Pilgrims performing Tawaf">
+        <div class="gallery-caption">
+          <strong>Tawaf</strong>
+          <span>A timeless ritual filled with devotion</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/Nabawi.jpg" alt="The Nabawi Mosque skyline">
+        <div class="gallery-caption">
+          <strong>Madina</strong>
+          <span>Beautiful views of the Prophet’s city</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/Prayer room (1).jfif" alt="Prayer room interior">
+        <div class="gallery-caption">
+          <strong>Prayer Spaces</strong>
+          <span>Comfort and calm for every pilgrim</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/Prayer room (2).jfif" alt="Prayer room with serene decor">
+        <div class="gallery-caption">
+          <strong>Quiet Reflection</strong>
+          <span>Spaces designed for peace and remembrance</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/hajj map.jfif" alt="Hajj route map">
+        <div class="gallery-caption">
+          <strong>Route Guide</strong>
+          <span>Step-by-step guidance for a smoother journey</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/h11.jfif" alt="A sacred accommodation view">
+        <div class="gallery-caption">
+          <strong>Comfortable Stays</strong>
+          <span>Reliable stay options near the holy sites</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/hotel1.jfif" alt="Hotel near the holy city">
+        <div class="gallery-caption">
+          <strong>Hotel Experience</strong>
+          <span>Convenient lodging for pilgrims and families</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/room1.jfif" alt="Pilgrim room interior">
+        <div class="gallery-caption">
+          <strong>Relaxing Rooms</strong>
+          <span>Simple comfort after each sacred day</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="images/p13.jfif" alt="Pilgrim journey image">
+        <div class="gallery-caption">
+          <strong>Shared Blessings</strong>
+          <span>Every step of the journey is cherished</span>
+        </div>
+      </div>
+
+      <div class="gallery-slider-controls">
+        <button class="gallery-nav prev" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="gallery-dots" aria-label="Slide indicators">
+          <button class="gallery-dot active" type="button" aria-label="Go to slide 1"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 2"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 3"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 4"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 5"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 6"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 7"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 8"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 9"></button>
+          <button class="gallery-dot" type="button" aria-label="Go to slide 10"></button>
+        </div>
+        <button class="gallery-nav next" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="guide-modal" class="guide-modal" aria-hidden="true">
+  <div class="guide-modal-inner" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+    <button type="button" class="guide-modal-close" aria-label="Close preview">Ã—</button>
+    <div class="guide-modal-media">
+      <img class="guide-modal-img" src="" alt="">
+    </div>
+    <div class="guide-modal-content">
+      <h3 id="guide-modal-title" class="guide-modal-title"></h3>
+      <p class="guide-modal-copy"></p>
+    </div>
+  </div>
+</div>
+
+<section class="section section-dark" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="faq.eyebrow">Frequently Asked</span>
+      <h2 data-i18n="faq.h2">Answers before you ask</h2>
+      <p class="muted" data-i18n="faq.lead">The most common questions pilgrims send us â€” answered honestly.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary data-i18n="faq.q1.q">What is the difference between Hajj and Umrah?</summary><div class="faq-body" data-i18n="faq.q1.a">Hajj is the obligatory pilgrimage performed once in a lifetime, only during 8â€“13 Dhul-Hijjah, with specific rituals at Mina, Arafat and Muzdalifah. Umrah is the shorter, non-obligatory pilgrimage performable any time of year â€” Ihram, Tawaf, Sa'i and Halq/Qasr.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q2.q">Are all packages on Safar-e-Haram verified?</summary><div class="faq-body" data-i18n="faq.q2.a">Yes. We only list agencies licensed by the Saudi Ministry of Hajj &amp; Umrah. Every package, hotel and transport detail is checked before publishing. No hidden fees.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q3.q">Can a woman travel without a mahram?</summary><div class="faq-body" data-i18n="faq.q3.a">Saudi Arabia now allows women aged 18+ to perform Hajj or Umrah in an organised group without a mahram. Many scholars permit this; we recommend confirming with your local scholar. See our Women Guide page.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q4.q">What if I get my period during Umrah?</summary><div class="faq-body" data-i18n="faq.q4.a">You may perform every ritual except Tawaf and prayer. Delay Tawaf and Sa'i until you become pure, then complete your Umrah. You remain in Ihram throughout.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q5.q">How early should I book?</summary><div class="faq-body" data-i18n="faq.q5.a">For Hajj â€” 6 to 9 months ahead. For Umrah in Ramadan â€” at least 4 months. Off-season Umrah can usually be arranged in 3â€“4 weeks.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q6.q">What vaccinations are required?</summary><div class="faq-body" data-i18n="faq.q6.a">Meningitis ACWY is mandatory (certificate valid 3 years, taken 10+ days before travel). Seasonal flu and COVID-19 vaccines are strongly recommended.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q7.q">Do you support elderly or wheelchair pilgrims?</summary><div class="faq-body" data-i18n="faq.q7.a">Yes â€” most of our packages offer wheelchair Tawaf and Sa'i, ground-floor hotel rooms, dedicated companions and medical assistance. See the Senior Support page.</div></details>
+      <details class="faq-item"><summary data-i18n="faq.q8.q">What is your refund policy?</summary><div class="faq-body" data-i18n="faq.q8.a">60+ days before departure: 80% refund. 30â€“60 days: 50%. Under 30 days: visa &amp; airfare non-refundable; hotel refund depends on agency terms.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- Reordered testimonials after FAQ -->
+<section class="section section-dark" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="reviews.eyebrow">Testimonials</span>
+      <h2 data-i18n="reviews.h2">What pilgrims say</h2>
+      <p class="muted" data-i18n="reviews.lead">Real feedback from recent pilgrims who travelled with us.</p>
+    </div>
+    <div class="reviews-grid">
+      <article class="review-card">
+        <div class="review-card-body">
+          <div class="review-stars" aria-hidden="true">
+            <span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span>
+          </div>
+          <blockquote data-i18n="reviews.r1.text">"Our Umrah was smooth and spiritually uplifting â€” Noor guided us through every ritual and the agency arranged everything perfectly."</blockquote>
+        </div>
+        <footer class="review-meta"><div class="review-person"><strong class="reviewer-name" data-i18n="reviews.r1.name">Aisha R.</strong><span class="reviewer-role" data-i18n="reviews.r1.role">Traveller, Pakistan</span></div><span class="review-date" data-i18n="reviews.r1.date">Mar 2026</span></footer>
+      </article>
+      <article class="review-card">
+        <div class="review-card-body">
+          <div class="review-stars" aria-hidden="true">
+            <span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span>
+          </div>
+          <blockquote data-i18n="reviews.r2.text">"Excellent senior support wheelchair, companion, and medical assistance made the journey comfortable for my father."</blockquote>
+        </div>
+        <footer class="review-meta"><div class="review-person"><strong class="reviewer-name" data-i18n="reviews.r2.name">Mohammed S.</strong><span class="reviewer-role" data-i18n="reviews.r2.role">Family Lead, UAE</span></div><span class="review-date" data-i18n="reviews.r2.date">Jan 2026</span></footer>
+      </article>
+      <article class="review-card">
+        <div class="review-card-body">
+          <div class="review-stars" aria-hidden="true">
+            <span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span>
+          </div>
+          <blockquote data-i18n="reviews.r3.text">"Transparent pricing and day-wise plans helped us choose the right Hajj package. Communication was fast."</blockquote>
+        </div>
+        <footer class="review-meta"><div class="review-person"><strong class="reviewer-name" data-i18n="reviews.r3.name">Fatima K.</strong><span class="reviewer-role" data-i18n="reviews.r3.role">Group Organizer, UK</span></div><span class="review-date" data-i18n="reviews.r3.date">Dec 2025</span></footer>
+      </article>
+      <article class="review-card">
+        <div class="review-card-body">
+          <div class="review-stars" aria-hidden="true">
+            <span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span>
+          </div>
+          <blockquote data-i18n="reviews.r4.text">"The new Safar-e-Haram logo feels trustworthy and modern â€” it gave us confidence to book through the site."</blockquote>
+        </div>
+        <footer class="review-meta"><div class="review-person"><strong class="reviewer-name" data-i18n="reviews.r4.name">Ahmed L.</strong><span class="reviewer-role" data-i18n="reviews.r4.role">Traveller, Saudi</span></div><span class="review-date" data-i18n="reviews.r4.date">Apr 2026</span></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <h3><span class="eyebrow " data-i18n="contact.eyebrow">Get in Touch</span></h3>
+
+      <h2 data-i18n="contact.h2">We're here for every step of your journey</h2>
+      <p class="muted" data-i18n="contact.lead">Our team replies within a few hours, every day from 9 AM to 9 PM AST.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-card">
+        <h3 data-i18n="contact.form.title">Send us a message</h3>
+        <p class="muted" style="font-size:.92rem" data-i18n="contact.form.lead">Have a question about a package, ritual, or special arrangement? Write to us.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name <span style="color:#E25;">*</span></label>
+              <input id="fullName" name="fullName" type="text" placeholder="Full name" aria-required="true" aria-describedby="fullNameHelp">
+              <div class="validation-message" id="fullNameHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number <span style="color:#E25;">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="e.g. 966500000000" aria-required="true" aria-describedby="phoneHelp">
+              <div class="validation-message" id="phoneHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address <span style="color:#E25;">*</span></label>
+              <input id="email" name="email" type="email" placeholder="Email address" aria-required="true" aria-describedby="emailHelp">
+              <div class="validation-message" id="emailHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="whatsapp">WhatsApp Number <span style="color:#ccc;font-weight:600">(Optional)</span></label>
+              <input id="whatsapp" name="whatsapp" type="tel" inputmode="numeric" placeholder="WhatsApp number" aria-describedby="whatsappHelp">
+              <div class="validation-message" id="whatsappHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="country">Country <span style="color:#E25;">*</span></label>
+              <select id="country" name="country" class="form-select" aria-required="true" aria-describedby="countryHelp">
+                <option value="">Select your country</option>
+                <option>Saudi Arabia</option>
+                <option>Pakistan</option>
+                <option>India</option>
+                <option>United Arab Emirates</option>
+                <option>United Kingdom</option>
+                <option>United States</option>
+                <option>Other</option>
+              </select>
+              <div class="validation-message" id="countryHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inquiryType">Inquiry Type <span style="color:#E25;">*</span></label>
+              <select id="inquiryType" name="inquiryType" class="form-select" aria-required="true" aria-describedby="inquiryHelp">
+                <option value="">Select inquiry type</option>
+                <option>Hajj Package</option>
+                <option>Umrah Package</option>
+                <option>Family Umrah</option>
+                <option>Group Booking</option>
+                <option>Visa Assistance</option>
+                <option>Hotel Booking</option>
+                <option>Flight Booking</option>
+                <option>General Inquiry</option>
+              </select>
+              <div class="validation-message" id="inquiryHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="preferredMonth">Preferred Travel Month <span style="color:#ccc;font-weight:600">(Optional)</span></label>
+              <select id="preferredMonth" name="preferredMonth" class="form-select" aria-describedby="monthHelp">
+                <option value="">Any month</option>
+                <option>Muharram</option>
+                <option>Safar</option>
+                <option>Rabi' al-Awwal</option>
+                <option>Rabi' al-Thani</option>
+                <option>Jumada al-Awwal</option>
+                <option>Jumada al-Thani</option>
+                <option>Rajab</option>
+                <option>Sha'ban</option>
+                <option>Ramadan</option>
+                <option>Shawwal</option>
+                <option>Dhu al-Qi'dah</option>
+                <option>Dhu al-Hijjah</option>
+              </select>
+              <div class="validation-message" id="monthHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pilgrims">Number of Pilgrims <span style="color:#ccc;font-weight:600">(Optional)</span></label>
+              <input id="pilgrims" name="pilgrims" type="number" min="1" placeholder="e.g. 2" aria-describedby="pilgrimsHelp">
+              <div class="validation-message" id="pilgrimsHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="subject">Subject <span style="color:#E25;">*</span></label>
+            <input id="subject" name="subject" type="text" placeholder="Subject (e.g. Umrah in December)" aria-required="true" aria-describedby="subjectHelp">
+            <div class="validation-message" id="subjectHelp" aria-live="polite"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Message <span style="color:#E25;">*</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="Your messageâ€¦" aria-required="true" aria-describedby="messageHelp"></textarea>
+            <div class="validation-message" id="messageHelp" aria-live="polite"></div>
+          </div>
+
+          <div style="display:flex;gap:12px;align-items:center">
+            <button type="submit" id="submitBtn" class="btn btn-gold btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <div id="spinner" aria-hidden="true" style="display:none;margin-left:6px"><i class="fa-solid fa-spinner fa-spin" style="font-size:1.2rem;color:var(--gold)"></i></div>
+            <div id="formStatus" role="status" aria-live="polite" style="margin-left:12px"></div>
+          </div>
+        </form>
+
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-envelope"></i><div><strong data-i18n="contact.info.email">hello@safareharam.com</strong><small data-i18n="contact.info.email_note">Email â€” replies within 24 hours</small></div></li>
+          <li><i class="fa-solid fa-phone"></i><div><strong data-i18n="contact.info.phone">+966 5000 00000</strong><small data-i18n="contact.info.phone_note">Call &amp; WhatsApp â€” 9 AM to 9 PM AST</small></div></li>
+          <li><i class="fa-solid fa-location-dot"></i><div><strong data-i18n="contact.info.addr">Ajyad Street, Makkah al-Mukarramah</strong><small data-i18n="contact.info.addr_note">Kingdom of Saudi Arabia</small></div></li>
+        </ul>
+      </div>
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps?q=Masjid+al-Haram,+Makkah&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-i18n="contact.map.title" data-i18n-attr="title" title="Makkah location map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container cta-panel">
+    <h2 data-i18n="cta.title">Ready to begin your sacred journey?</h2>
+    <p class="muted" data-i18n="cta.lead" style="max-width:540px;margin:0 auto 1.5rem">Talk to our team and we'll match you with the right verified package.</p>
+    <div class="hero-actions" style="justify-content:center">
+      <a href="packages.html" class="btn btn-gold"><span data-i18n="common.view_packages">View Packages</span></a>
+      <a href="register.html" class="btn btn-outline"><span data-i18n="common.start">Get Started</span></a>
+    </div>
+  </div>
+</section>
+
+<script>
+function animateHomeStats(){
+  const counters = document.querySelectorAll('.homepage .stat-row h3[data-target]');
+  if(!counters.length) return;
+  counters.forEach(el => {
+    const target = Number(el.dataset.target) || 0;
+    const suffix = el.dataset.suffix || '';
+    let current = 0;
+    const duration = 1800;
+    const stepTime = 30;
+    const step = Math.max(target / (duration / stepTime), 1);
+    const timer = setInterval(() => {
+      current += step;
+      if(current >= target){
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = `${Math.round(current)}${suffix}`;
+    }, stepTime);
+  });
+}
+
+document.addEventListener('DOMContentLoaded', animateHomeStats);
+</script>
+
+</main>
+
+<footer class="sh-footer">
+    <div class="container">
+        <div class="foot-grid">
+              <div>
+                      <div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+                              <p class="muted" style="font-size:.9rem" data-i18n="foot.tag">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah â€” verified packages, AI guidance and pilgrim tools in one place.</p>
+                                    </div>
+                                          <div>
+                                                  <h5 data-i18n="foot.quick">Journey</h5>
+                                                          <ul>
+                                                                    <li><a href="packages.html" data-i18n="foot.link_hajj">Hajj Packages</a></li>
+                                                                              <li><a href="packages.html" data-i18n="foot.link_umrah">Umrah Packages</a></li>
+                                                                                        <li><a href="tools.html" data-i18n="foot.link_tools">Pilgrim Tools</a></li>
+                                                                                                  <li><a href="contact.html" data-i18n="foot.link_contact">Contact</a></li>
+                                                                                                          </ul>
+                                                                                                                </div>
+                                                                                                                      <div>
+                                                                                                                              <h5 data-i18n="foot.pages">Support</h5>
+                                                                                                                                      <ul>
+                                                                                                                                                <li><a href="hajj-guide.html" data-i18n="foot.link_hajj_guide">Hajj Guide</a></li>
+                                                                                                                                                          <li><a href="umrah-guide.html" data-i18n="foot.link_umrah_guide">Umrah Guide</a></li>
+                                                                                                                                                                    <li><a href="index.html#faq" data-i18n="foot.link_faq">FAQ</a></li>
+                                                                                                                                                                              <li><a href="contact.html" data-i18n="foot.link_contact_us">Contact Us</a></li>
+                                                                                                                                                                                      </ul>
+                                                                                                                                                                                            </div>
+                                                                                                                                                                                                  <div>
+                                                                                                                                                                                                          <h5 data-i18n="foot.connect">Connect</h5>
+                                                                                                                                                                                                                  <ul>
+                                                                                                                                                                                                                            <li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i><span data-i18n="contact.info.email">hello@safareharam.com</span></a></li>
+                                                                                                                                                                                                                                      <li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i><span data-i18n="contact.info.phone">+966 5000 00000</span></a></li>
+                                                                                                                                                                                                                                                <li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i><span data-i18n="foot.link_contact_us">WhatsApp Support</span></a></li>
+                                                                                                                                                                                                                                                        </ul>
+                                                                                                                                                                                                                                                              </div>
+                                                                                                                                                                                                                                                                  </div>
+                                                                                                                                                                                                                                                                      <div class="foot-bot" data-i18n="foot.rights">Â© 2026 Safar-e-Haram. Crafted with reverence. All packages are operated by licensed Saudi Ministry-approved agencies.</div>
+                                                                                                                                                                                                                                                                        </div>
+                                                                                                                                                                                                                                                                        </footer>>
+<script src="js/i18n.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/scroll-reveal.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/assistant.js"></script>
+<script src="js/contact.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function(){
+    const modal = document.getElementById('guide-modal');
+    const modalImg = modal.querySelector('.guide-modal-img');
+    const modalTitle = modal.querySelector('.guide-modal-title');
+    const modalCopy = modal.querySelector('.guide-modal-copy');
+    const closeBtn = modal.querySelector('.guide-modal-close');
+    const guideButtons = document.querySelectorAll('.guide-btn');
+
+    const gallerySlider = document.querySelector('.gallery-slider');
+    if(gallerySlider){
+      const slides = Array.from(gallerySlider.querySelectorAll('.gallery-slide'));
+      const dots = Array.from(gallerySlider.querySelectorAll('.gallery-dot'));
+      const prevBtn = gallerySlider.querySelector('.gallery-nav.prev');
+      const nextBtn = gallerySlider.querySelector('.gallery-nav.next');
+      let activeIndex = 0;
+      let autoplay;
+
+      function showSlide(index){
+        activeIndex = (index + slides.length) % slides.length;
+        slides.forEach((slide, slideIndex) => {
+          slide.classList.toggle('active', slideIndex === activeIndex);
+        });
+        dots.forEach((dot, dotIndex) => {
+          dot.classList.toggle('active', dotIndex === activeIndex);
+        });
+      }
+
+      function startAutoplay(){
+        clearInterval(autoplay);
+        autoplay = setInterval(() => showSlide(activeIndex + 1), 5000);
+      }
+
+      prevBtn?.addEventListener('click', () => {
+        showSlide(activeIndex - 1);
+        startAutoplay();
+      });
+
+      nextBtn?.addEventListener('click', () => {
+        showSlide(activeIndex + 1);
+        startAutoplay();
+      });
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          showSlide(index);
+          startAutoplay();
+        });
+      });
+
+      gallerySlider.addEventListener('mouseenter', () => clearInterval(autoplay));
+      gallerySlider.addEventListener('mouseleave', startAutoplay);
+
+      showSlide(0);
+      startAutoplay();
+    }
+
+    function openModal(card){
+      const image = card.dataset.img || card.querySelector('img')?.src;
+      const title = card.dataset.title || card.querySelector('.guide-card-title')?.textContent;
+      const copy = card.dataset.copy || card.querySelector('.guide-card-copy')?.textContent;
+      modalImg.src = image;
+      modalImg.alt = title || 'Sacred place preview';
+      modalTitle.textContent = title || 'Sacred place';
+      modalCopy.textContent = copy || '';
+      modal.classList.add('active');
+      document.body.classList.add('modal-open');
+      modal.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeModal(){
+      modal.classList.remove('active');
+      document.body.classList.remove('modal-open');
+      modal.setAttribute('aria-hidden', 'true');
+    }
+
+    guideButtons.forEach(function(button){
+      button.addEventListener('click', function(event){
+        event.preventDefault();
+        const card = button.closest('.guide-card');
+        if(card) openModal(card);
+      });
+    });
+
+    document.querySelectorAll('.gallery-card').forEach(function(card){
+      card.addEventListener('click', function(){
+        openModal(card);
+      });
+    });
+
+    modalImg.addEventListener('click', function(){
+      modalImg.classList.toggle('zoomed');
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function(event){
+      if(event.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', function(event){
+      if(event.key === 'Escape' && modal.classList.contains('active')){
+        closeModal();
+      }
+    });
+
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => item.addEventListener('toggle', () => {
+      if(item.open){
+        faqItems.forEach(other => { if(other !== item) other.open = false; });
+      }
+    }));
+  });
+</script>
+</body></html>
+
+
+

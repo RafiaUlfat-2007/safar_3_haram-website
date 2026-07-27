@@ -1,0 +1,51 @@
+:root{
+   --emerald:#062F2A; --emerald-2:#0A4A41; --emerald-deep:#031916;
+  --gold:#d4af37;
+  --black:#26111110;
+  --muted:#6c757d;
+  --m-0 :rgba(255,255,255,.06); --border:rgba(212,175,55,.22);
+}
+
+  :root{
+  --emerald:#062F2A; --emerald-2:#0A4A41; --emerald-deep:#031916;
+  --gold:#D4AF37; --gold-soft:#E7C76A; --ivory:#F8F8F8; --black:#0A0A0A;
+  --text:#E9E6DD; --muted:#9FB2AE;
+  --glass:rgba(255,255,255,.06); --border:rgba(212,175,55,.22);
+  --grad-gold:linear-gradient(135deg,#E7C76A 0%, #D4AF37 50%, #A07C1E 100%);
+  --grad-emerald:linear-gradient(160deg,#062F2A 0%, #0A4A41 60%, #031916 100%);
+}
+*{box-sizing:border-box}
+.html{scroll-behavior:smooth}
+.html, body{scroll-behavior:smooth}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:#062F2A; color:#D4AF37; padding-top:72px}
+.hero-section{background:linear-gradient(180deg, rgba(103, 190, 228, 0.311), rgba(119, 210, 213, 0.484)), url('../images/madina') center/cover no-repeat; padding:120px 0 80px}
+.btn-gold{background:var(--gold); color:rgba(0,0,0,0.8); border:none}
+.hajj-guide-page .hero .btn-gold,
+.hajj-guide-page main .btn-gold{transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease}
+.hajj-guide-page .hero .btn-gold:hover,
+.hajj-guide-page .hero .btn-gold:focus-visible,
+.hajj-guide-page .hero .btn-gold:active,
+.hajj-guide-page main .btn-gold:hover,
+.hajj-guide-page main .btn-gold:focus-visible,
+.hajj-guide-page main .btn-gold:active{transform:translateY(-3px);background:linear-gradient(135deg,#f2d878 0%,#e3c04b 45%,#d4af37 100%);color:#000000;box-shadow:0 12px 28px -14px rgba(212,175,55,.65)}
+.hajj-guide-page .nav-actions .btn-gold:hover,
+.hajj-guide-page .nav-actions .btn-gold:focus-visible,
+.hajj-guide-page .nav-actions .btn-gold:active{
+  transform:translateY(-2px);
+  background:linear-gradient(135deg,#f2d878 0%,#e3c04b 45%,#d4af37 100%);
+  color:#000000;
+  box-shadow:0 10px 22px -14px rgba(212,175,55,.6);
+}
+.text-gold{color:var(--gold)}
+.fit-cover{height:260px; object-fit:cover}
+.card{border-radius:12px}
+.checklist li::marker{color:var(--green)}
+.reveal{opacity:0; transform:translateY(12px); transition:opacity .6s ease, transform .6s ease}
+.reveal.revealed{opacity:1; transform:none}
+.reveal-small{opacity:0; transform:translateX(-8px); transition:opacity .5s ease, transform .5s ease}
+.reveal-small.revealed{opacity:1; transform:none}
+@media (max-width:576px){
+  .hero-section{padding:80px 0}
+  .fit-cover{height:180px}
+  body{padding-top:56px}
+}

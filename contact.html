@@ -1,0 +1,269 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safar-e-Haram Digital Companion for Hajj & Umrah</title>
+<meta name="description" content="AI-powered Hajj & Umrah guidance, verified packages, women & senior support.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="homepage">
+
+<nav class="sh-navbar" data-no-i18n>
+  <div class="nav-shell">
+    <a class="nav-brand" href="index.html"><img class="nav-logo" src="images/logo1.png" alt="Safar-e-Haram logo"></a>    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="hajj-guide.html">Hajj Guide</a></li>
+      <li><a href="umrah-guide.html">Umrah Guide</a></li>
+
+      <li class="nav-item dropdown">
+        <a class="dropdown-toggle" href="packages.html" id="packagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Agencies</a>
+        <ul class="dropdown-menu" aria-labelledby="packagesDropdown">
+          <li><h6 class="dropdown-header">Existing Packages</h6></li>
+          <li><a class="dropdown-item" href="packages.html">View Agencies/Packages</a></li>
+
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Hotels</h6></li>
+          <li><a class="dropdown-item" href="hotel1.html">Swissotel Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel2.html">Pullman ZamZam Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel3.html">Hilton Suites Makkah</a></li>
+          <li><a class="dropdown-item" href="hotel4.html">Makkah Clock Royal Tower</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><h6 class="dropdown-header">Transport</h6></li>
+          <li><a class="dropdown-item" href="taxi-service.html">Taxi Service</a></li>
+          <li><a class="dropdown-item" href="ride-hailing.html">Private Car</a></li>
+          <li><a class="dropdown-item" href="haram-shuttle.html">Bus Service</a></li>
+          <li><a class="dropdown-item" href="makkah-metro.html">Metro</a></li>
+          <li><a class="dropdown-item" href="haramain-train.html">Train</a></li>
+          <li><a class="dropdown-item" href="airport-transfer.html">Airport Transfer</a></li>
+        </ul>
+      </li>
+            <li><a href="agent.html" >Agent</a></li>
+
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+    
+      <a href="login.html" class="auth-link" data-auth="guest">Login</a>
+      <a href="register.html" class="btn btn-gold btn-sm" data-auth="guest">Register</a>
+      <a href="dashboard.html" class="user-chip" data-auth="user" style="display:none">
+        <i class="fa-solid fa-user"></i> <span data-user-name>User</span>
+      </a>
+      <a href="#" id="logoutBtn" class="auth-link" data-auth="user" style="display:none">Logout</a>
+    </div>
+  </div>
+</nav>
+<main>
+<section class="section section-dark" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="contact.eyebrow">Get in Touch</span>
+      <h2 data-i18n="contact.h2">We're here for every step of your journey</h2>
+      <p class="muted" data-i18n="contact.lead">Our team replies within a few hours, every day from 9 AM to 9 PM AST.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-card">
+        <h3 data-i18n="contact.form.title">Send us a message</h3>
+        <p class="muted" style="font-size:.92rem" data-i18n="contact.form.lead">Have a question about a package, ritual, or special arrangement? Write to us.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name <span style="color:#E25;">*</span></label>
+              <input id="fullName" name="fullName" type="text" placeholder="Full name" aria-required="true" aria-describedby="fullNameHelp">
+              <div class="validation-message" id="fullNameHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number <span style="color:#E25;">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="e.g. 966500000000" aria-required="true" aria-describedby="phoneHelp">
+              <div class="validation-message" id="phoneHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address <span style="color:#E25;">*</span></label>
+              <input id="email" name="email" type="email" placeholder="Email address" aria-required="true" aria-describedby="emailHelp">
+              <div class="validation-message" id="emailHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="whatsapp">WhatsApp Number <span style="color:#ccc;font-weight:600">(Optional)</span></label>
+              <input id="whatsapp" name="whatsapp" type="tel" inputmode="numeric" placeholder="WhatsApp number" aria-describedby="whatsappHelp">
+              <div class="validation-message" id="whatsappHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="country">Country <span style="color:#E25;">*</span></label>
+              <select id="country" name="country" class="form-select" aria-required="true" aria-describedby="countryHelp">
+                <option value="">Select your country</option>
+                <option>Saudi Arabia</option>
+                <option>Pakistan</option>
+                <option>India</option>
+                <option>United Arab Emirates</option>
+                <option>United Kingdom</option>
+                <option>United States</option>
+                <option>Other</option>
+              </select>
+              <div class="validation-message" id="countryHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inquiryType">Inquiry Type <span style="color:#E25;">*</span></label>
+              <select id="inquiryType" name="inquiryType" class="form-select" aria-required="true" aria-describedby="inquiryHelp">
+                <option value="">Select inquiry type</option>
+                <option>Hajj Package</option>
+                <option>Umrah Package</option>
+                <option>Family Umrah</option>
+                <option>Group Booking</option>
+                <option>Visa Assistance</option>
+                <option>Hotel Booking</option>
+                <option>Flight Booking</option>
+                <option>General Inquiry</option>
+              </select>
+              <div class="validation-message" id="inquiryHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label class="form-label" for="preferredMonth">Preferred Travel Month <span style="color:#ccc;font-weight:600">(Optional)</span></label>
+              <select id="preferredMonth" name="preferredMonth" class="form-select" aria-describedby="monthHelp">
+                <option value="">Any month</option>
+                <option>Muharram</option>
+                <option>Safar</option>
+                <option>Rabi' al-Awwal</option>
+                <option>Rabi' al-Thani</option>
+                <option>Jumada al-Awwal</option>
+                <option>Jumada al-Thani</option>
+                <option>Rajab</option>
+                <option>Sha'ban</option>
+                <option>Ramadan</option>
+                <option>Shawwal</option>
+                <option>Dhu al-Qi'dah</option>
+                <option>Dhu al-Hijjah</option>
+              </select>
+              <div class="validation-message" id="monthHelp" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pilgrims">Number of Pilgrims <span style="color:#ccc;font-weight:600">(Optional)</span></label>
+              <input id="pilgrims" name="pilgrims" type="number" min="1" placeholder="e.g. 2" aria-describedby="pilgrimsHelp">
+              <div class="validation-message" id="pilgrimsHelp" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="subject">Subject <span style="color:#E25;">*</span></label>
+            <input id="subject" name="subject" type="text" placeholder="Subject (e.g. Umrah in December)" aria-required="true" aria-describedby="subjectHelp">
+            <div class="validation-message" id="subjectHelp" aria-live="polite"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Message <span style="color:#E25;">*</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="Your message" aria-required="true" aria-describedby="messageHelp"></textarea>
+            <div class="validation-message" id="messageHelp" aria-live="polite"></div>
+          </div>
+
+          <div style="display:flex;gap:12px;align-items:center">
+            <button type="submit" id="submitBtn" class="btn btn-gold btn-block" >Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <div id="spinner" aria-hidden="true" style="display:none;margin-left:6px"><i class="fa-solid fa-spinner fa-spin" style="font-size:1.2rem;color:var(--gold)"></i></div>
+            <div id="formStatus" role="status" aria-live="polite" style="margin-left:12px"></div>
+          </div>
+        </form>
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-envelope"></i><div><strong data-i18n="contact.info.email">hello@safareharam.com</strong><small data-i18n="contact.info.email_note">Email Ã¢â‚¬â€ replies within 24 hours</small></div></li>
+          <li><i class="fa-solid fa-phone"></i><div><strong data-i18n="contact.info.phone">+966 5000 00000</strong><small data-i18n="contact.info.phone_note">Call &amp; WhatsApp Ã¢â‚¬â€ 9 AM to 9 PM AST</small></div></li>
+          <li><i class="fa-solid fa-location-dot"></i><div><strong data-i18n="contact.info.addr">Ajyad Street, Makkah al-Mukarramah</strong><small data-i18n="contact.info.addr_note">Kingdom of Saudi Arabia</small></div></li>
+        </ul>
+      </div>
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps?q=Masjid+al-Haram,+Makkah&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-i18n="contact.map.title" data-i18n-attr="title" title="Makkah location map"></iframe>
+      </div>
+    </div>
+    <div class="contact-cards">
+      <div class="contact-card glass">
+        <div class="card-icon"><i class="fa-regular fa-clock"></i></div>
+        <h4>Business Hours</h4>
+        <p>Monday - Sunday<br>9:00 AM - 9:00 PM (AST)</p>
+      </div>
+      <div class="contact-card glass">
+        <div class="card-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h4>Why Contact Us?</h4>
+        <p>Hajj Packages<br>Umrah Packages<br>Visa Assistance<br>Flight &amp; Hotel Booking<br>Group Tours</p>
+      </div>
+      <div class="contact-card glass">
+        <div class="card-icon"><i class="fa-solid fa-truck-medical"></i></div>
+        <h4>Emergency Support</h4>
+        <p>24/7 Emergency Support for pilgrims currently travelling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container cta-panel">
+    <h2 data-i18n="cta.title">Ready to begin your sacred journey?</h2>
+    <p class="muted" data-i18n="cta.lead" style="max-width:540px;margin:0 auto 1.5rem">Talk to our team and we'll match you with the right verified package.</p>
+    <div class="hero-actions" style="justify-content:center">
+      <a href="packages.html" class="btn btn-gold"><span data-i18n="common.view_packages">View Packages</span></a>
+      <a href="register.html" class="btn btn-outline"><span data-i18n="common.start">Get Started</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sh-footer" data-no-i18n>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="nav-brand" style="margin-bottom:1rem" data-no-i18n><i class="fa-solid fa-kaaba" style="color:var(--gold)"></i> Safar<span style="color:var(--gold)">-e-</span>Haram</div>
+        <p class="muted" style="font-size:.9rem">Your trusted digital companion for the sacred journey of Hajj &amp; Umrah Ã¢â‚¬â€ verified packages, AI guidance and pilgrim tools in one place.</p>
+      </div>
+      <div>
+        <h5>Journey</h5>
+        <ul>
+          <li><a href="hajj.html">Hajj Packages</a></li>
+          <li><a href="umrah.html">Umrah Packages</a></li>
+          <li><a href="tools.html">Pilgrim Tools</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="women.html">Women Guide</a></li>
+          <li><a href="seniors.html">Senior Support</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="mailto:hello@safareharam.com"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:6px"></i>hello@safareharam.com</a></li>
+          <li><a href="tel:+966500000000"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:6px"></i>+966 5000 00000</a></li>
+          <li><a href="https://wa.me/966500000000" target="_blank"><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:6px"></i>WhatsApp Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">Ã‚Â© 2026 Safar-e-Haram. Crafted with reverence. All packages are operated by licensed Saudi Ministry-approved agencies.</div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/agency.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
+
+
+
